@@ -2,13 +2,6 @@ name: Digital Factory - investigar oportunidades
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - digital-factory/**
-      - .github/workflows/digital-factory-research.yml
-  schedule:
-    - cron: '17 8 * * 1-5'
 
 permissions:
   contents: read
@@ -52,5 +45,5 @@ jobs:
 
 # No usa API de IA, no instala dependencias, no escribe en el repositorio,
 # no carga artifacts/caches y no publica productos ni modifica cuentas.
-# 08:17 UTC: 09:17 Madrid en invierno y 10:17 en verano. GitHub puede retrasar
-# las ejecuciones y desactiva schedules públicos tras 60 días sin actividad.
+# Solo se ejecuta mediante workflow_dispatch. No tiene programación recurrente
+# ni disparadores automáticos por cambios en el repositorio.

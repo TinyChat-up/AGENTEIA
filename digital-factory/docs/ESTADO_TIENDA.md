@@ -52,3 +52,9 @@
 Aquí se registran estados de configuración y metadatos de la oferta. Los archivos completos de pago se conservan fuera del repositorio. No se incluyen identificadores de Stripe, correos, direcciones, documentos de identidad, datos bancarios ni información de compradores.
 
 Los informes de investigación de GitHub conservan el estado de su primera ejecución. Sus listas vacías de acciones comerciales describen lo que hizo aquel rastreador; el estado posterior de la tienda se consulta en este documento y en `business.json`.
+
+## Instrucción del 14 de diciembre
+
+El titular solicita trabajo durante la sesión, sin programación, con un objetivo de 1.000 EUR de ingresos comprobados. El objetivo no es una previsión ni un beneficio. La tarea nocturna de ChatGPT se ha pausado y el workflow pasa a ejecución manual. No se ha asignado un límite de gasto para publicidad; se trabaja con promoción gratuita.
+
+Se incorpora una condición de calidad: verificar el funcionamiento, describir con precisión el contenido, comprobar la entrega y completar los datos y condiciones legales antes de vender. No se promete ausencia de devoluciones ni se eliminan derechos obligatorios. La tienda conserva el producto Invisible y el registro sigue en cero ventas.

@@ -11,7 +11,7 @@ Base operativa iniciada el **13 de diciembre de 2026**. El objetivo es probar un
 | Por qué hemos elegido la primera oferta | [Comparación comercial de tres alternativas](company/PRIMERA_OFERTA.md) |
 | Muestra que puede compartirse | [Petición de cliente: primera ficha](company/MUESTRA_GRATUITA.md) |
 | Primera búsqueda real | [Informe de 20 repositorios](reports/research-latest.md) |
-| Investigación recurrente | [Ejecuciones de GitHub Actions](https://github.com/TinyChat-up/AGENTEIA/actions/workflows/digital-factory-research.yml) |
+| Investigación manual | [Ejecuciones de GitHub Actions](https://github.com/TinyChat-up/AGENTEIA/actions/workflows/digital-factory-research.yml) |
 | Costes y fuentes | [Fuentes y límites](docs/FUENTES_Y_LIMITES.md) |
 | Qué se ha comprobado | [Verificación](docs/VERIFICACION.md) |
 
@@ -23,13 +23,13 @@ La tienda Payhip ya es accesible y muestra el nombre **Poketeam**, con idioma Sp
 
 El plan seleccionado es **Free Forever: 0 € al mes y 5 % por venta**, más las comisiones del procesador. Stripe está elegido, pero su conexión a Payhip no ha terminado: queda pendiente la autenticación de acceso. Apple Pay no está verificado en checkout. Se han guardado el recibo en español, la gestión de IVA UE/UK y una pregunta Legal de acceso inmediato aplicada solo a este producto; estos ajustes no acreditan un cumplimiento jurídico completo. La identidad legal y la situación fiscal del vendedor siguen pendientes de confirmar. No hay ventas ni una prueba de entrega posterior al pago. El detalle se conserva en [Estado de la tienda](docs/ESTADO_TIENDA.md).
 
-## Qué hace la automatización
+## Investigación bajo demanda
 
 El rastreador consulta cuatro búsquedas acotadas en GitHub: CSV, PDF, productividad Swift y nonogramas. Revisa metadatos de mantenimiento y el archivo de licencia de hasta 20 resultados. Produce un informe con candidatos técnicos y descartes. No evalúa por sí solo si un negocio será rentable, si necesita backend, si sirve para iPhone o si todos sus recursos pueden reutilizarse comercialmente.
 
-El workflow está configurado para ejecutarse al cambiar esta carpeta, mediante el botón **Run workflow** y de lunes a viernes a las **08:17 UTC** —09:17 en Madrid en invierno y 10:17 en verano—. Los resultados nuevos aparecen en el resumen de cada ejecución de Actions. Los archivos de `reports/` conservan la primera investigación como evidencia; no se actualizan automáticamente por commit.
+El workflow se ejecuta **únicamente de forma manual**, mediante el botón **Run workflow**. No tiene horarios ni disparadores automáticos por cambios en el repositorio. Antes de investigar, ejecuta las comprobaciones del rastreador. Los resultados nuevos aparecen en el resumen de esa ejecución de Actions. Los archivos de `reports/` conservan la primera investigación como evidencia; no se actualizan automáticamente por commit.
 
-La ejecución usa un runner estándar de un repositorio público, Python sin dependencias externas y el token temporal de GitHub con permiso de lectura. No depende del Mac. GitHub puede retrasar o suspender ejecuciones según sus reglas; véanse las [fuentes](docs/FUENTES_Y_LIMITES.md). Si el repositorio pasa a privado, el trabajo se omite para revisar antes el presupuesto.
+La ejecución manual usa un runner estándar de un repositorio público, Python sin dependencias externas y el token temporal de GitHub con permiso de lectura. No depende del Mac. Si el repositorio pasa a privado, el trabajo se omite para revisar antes el presupuesto; véanse las [fuentes](docs/FUENTES_Y_LIMITES.md).
 
 ## Decisiones que siguen requiriendo trabajo
 

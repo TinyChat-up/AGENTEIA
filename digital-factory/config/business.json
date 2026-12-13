@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "status_as_of_date": "2026-12-13",
-  "status_recorded_at_utc": "2026-12-13T22:59:55Z",
+  "status_as_of_date": "2026-12-14",
+  "status_recorded_at_utc": "2026-12-13T23:09:27Z",
   "internal_name": "Digital Factory",
   "public_brand_verified": false,
   "additional_paid_services_budget_eur": 0,
@@ -76,7 +76,13 @@
       "receipt_ok": null
     },
     "post_payment_delivery_test_performed": false,
-    "public_paid_asset_path": null
+    "public_paid_asset_path": null,
+    "release_gate": "blocked_pending_payment_delivery_and_seller_checks"
   },
-  "ios_status": "later_stage"
+  "ios_status": "later_stage",
+  "operating_mode": "on_demand",
+  "scheduled_work_enabled": false,
+  "revenue_goal_eur": 1000,
+  "revenue_goal_status": "not_reached",
+  "paid_advertising_spend_cap_eur": null
 }

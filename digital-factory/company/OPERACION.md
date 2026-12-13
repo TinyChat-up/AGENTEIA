@@ -8,7 +8,7 @@ Un negocio de productos digitales y contenido útil para profesionales. Una mism
 
 El primer objetivo comercial es una venta o comisión verificable. Es un criterio de validación, no una previsión de ingresos. No se presupone que una herramienta gratuita, un repositorio popular o un vídeo con visitas generen compradores.
 
-## Primer proceso automatizable
+## Investigación manual actual
 
 1. Buscar proyectos públicos en un conjunto limitado de consultas.
 2. Recoger evidencias de mantenimiento y licencia sin ejecutar código ajeno.
@@ -16,7 +16,7 @@ El primer objetivo comercial es una venta o comisión verificable. Es un criteri
 4. Combinar esa información técnica con una revisión comercial de alternativas y del problema del comprador.
 5. Elegir un solo experimento de venta con un entregable completo.
 
-La búsqueda técnica se ejecuta mediante Python sin bibliotecas externas. El análisis comercial y la creación se realizan durante el trabajo con el asistente; no se anuncia un agente de IA permanente que no esté conectado.
+La búsqueda técnica se ejecuta mediante Python sin bibliotecas externas, cuando se inicia expresamente. El workflow de GitHub conserva únicamente la ejecución manual: no tiene horarios ni se inicia al cambiar archivos del repositorio. Sus comprobaciones se ejecutan antes de cada investigación. El análisis comercial y la creación se realizan durante el trabajo con el asistente; no se anuncia un agente de IA permanente que no esté conectado.
 
 ## Primera oferta preparada
 
@@ -49,6 +49,6 @@ Umbral propuesto para revisar el experimento: 20 personas del público objetivo 
 - **IA continua:** pendiente de elegir una vía de uso con límites y presupuesto conocidos; no utilizar una clave de API facturable por defecto.
 - **Gestión del titular:** confirmar identidad legal, condiciones de venta y situación fiscal. La pregunta Legal de acceso inmediato y la gestión de IVA guardadas son ajustes de plataforma; no sustituyen esa revisión ni constituyen por sí mismas una empresa.
 
-## Revisión semanal
+## Revisión durante las sesiones de trabajo
 
-Consultar el último informe de investigación, revisar una oportunidad, comprobar el [estado de la oferta y sus pendientes](../docs/ESTADO_TIENDA.md) y registrar solo ingresos confirmados. Distinguir la tienda preparada de un canal de cobro operativo: Payhip y el producto privado ya están guardados, pero la conexión de pagos y su verificación están pendientes. La ejecución continua de IA no está conectada.
+Al retomar el trabajo, consultar el último informe de investigación, revisar una oportunidad, comprobar el [estado de la oferta y sus pendientes](../docs/ESTADO_TIENDA.md) y registrar solo ingresos confirmados. Esta revisión no está programada como tarea recurrente. Distinguir la tienda preparada de un canal de cobro operativo: Payhip y el producto privado ya están guardados, pero la conexión de pagos y su verificación están pendientes. La ejecución continua de IA no está conectada.
