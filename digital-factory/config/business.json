@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "status_as_of_date": "2026-12-13",
+  "status_recorded_at_utc": "2026-12-13T22:59:55Z",
   "internal_name": "Digital Factory",
   "public_brand_verified": false,
   "additional_paid_services_budget_eur": 0,
@@ -66,6 +67,13 @@
       "cover": true,
       "sample_pdf": true,
       "sample_pdf_pages": 2
+    },
+    "delivery_verification": {
+      "status": "not_tested",
+      "method": null,
+      "checked_at_utc": null,
+      "download_ok": null,
+      "receipt_ok": null
     },
     "post_payment_delivery_test_performed": false,
     "public_paid_asset_path": null

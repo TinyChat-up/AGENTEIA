@@ -2,6 +2,8 @@
 
 **Fecha del registro: 13 de diciembre de 2026.** Este documento recoge la configuración observada durante la sesión de preparación autorizada. Es una instantánea del trabajo realizado; no sustituye la comprobación de cambios posteriores. El estado estructurado está en [business.json](../config/business.json).
 
+**Revisión del registro: 13 de diciembre de 2026, 22:59:55 UTC.** Esta hora corresponde al registro de estado, no a una prueba de pago o entrega. La última comprobación no confirmó la conexión de Stripe a Payhip; se mantiene `authentication_pending`, sin atribuir una causa.
+
 ## Resultado actual
 
 **Solicitud Clara está guardado como producto privado en Payhip. La conexión de pagos todavía no está terminada y no hay ventas registradas.**
@@ -28,8 +30,13 @@
 | Ventas del proyecto | **Ninguna registrada.** |
 | Ingresos confirmados del proyecto | **0 EUR.** |
 | Entrega posterior al pago | **No se ha realizado una prueba.** |
+| Resultado de verificación de entrega | **Sin probar** (`not_tested`). |
+| Método y fecha de prueba de entrega | Sin registrar (`null`). |
+| Descarga del archivo y recepción del recibo | Sin comprobar; ambos resultados son `null`. |
 | Identidad legal del vendedor | Pendiente de confirmar. |
 | Situación fiscal del vendedor | Pendiente de confirmar. |
+
+`delivery_verification` registra el resultado de la entrega por separado de la realización de una prueba. Sus campos vacíos significan que todavía no se ha comprobado; no indican un fallo. El indicador existente `post_payment_delivery_test_performed` se mantiene en `false`.
 
 ## Trabajo pendiente
 
