@@ -1,0 +1,47 @@
+# Estado de la tienda y de la primera oferta
+
+**Fecha del registro: 13 de diciembre de 2026.** Este documento recoge la configuración observada durante la sesión de preparación autorizada. Es una instantánea del trabajo realizado; no sustituye la comprobación de cambios posteriores. El estado estructurado está en [business.json](../config/business.json).
+
+## Resultado actual
+
+**Solicitud Clara está guardado como producto privado en Payhip. La conexión de pagos todavía no está terminada y no hay ventas registradas.**
+
+| Área | Estado registrado |
+|---|---|
+| Acceso a Payhip | Disponible; tienda accesible para su preparación. |
+| Nombre visible de tienda | Poketeam. No confirma por sí solo la identidad legal del vendedor. |
+| Idioma de tienda | Spanish. |
+| Producto | Solicitud Clara. |
+| Identificador de producto Payhip | `YFXl3`. |
+| URL de referencia | [https://payhip.com/b/YFXl3](https://payhip.com/b/YFXl3). No se presenta como compra pública operativa. |
+| Visibilidad guardada | **Invisible (privado)**. |
+| Archivos cargados | ZIP para el comprador, aproximadamente 87 KB; portada; muestra PDF de dos páginas. |
+| Precio guardado | **19 EUR, pago único**. No validado por compradores. |
+| Plan Payhip | **Free Forever: 0 EUR al mes y 5 % por venta**. Las comisiones del procesador son adicionales. |
+| Impuestos en el precio | Opción de impuestos incluidos guardada. |
+| Gestión de IVA UE/UK | Activada en Payhip. No acredita por sí sola la situación fiscal del titular. |
+| Recibo | Configuración en español guardada; esto no acredita que un comprador haya recibido ya un recibo. |
+| Pregunta Legal de acceso inmediato | Guardada y aplicada **solo al producto `YFXl3`**. No se da por validado el cumplimiento jurídico completo. |
+| Procesador elegido | Stripe. |
+| Conexión Stripe–Payhip | **No terminada: autenticación de acceso pendiente.** |
+| Apple Pay en el checkout | **No verificado.** |
+| Ventas del proyecto | **Ninguna registrada.** |
+| Ingresos confirmados del proyecto | **0 EUR.** |
+| Entrega posterior al pago | **No se ha realizado una prueba.** |
+| Identidad legal del vendedor | Pendiente de confirmar. |
+| Situación fiscal del vendedor | Pendiente de confirmar. |
+
+## Trabajo pendiente
+
+1. Completar la autenticación de acceso y confirmar que la conexión de Stripe a Payhip termina en la cuenta pertinente. No guardar documentos de identidad ni datos de la cuenta en este repositorio.
+2. Confirmar la identidad legal, la situación fiscal y las condiciones de venta del titular. Revisar la adecuación de los ajustes guardados al producto y a la actividad.
+3. Comprobar qué métodos de pago aparecen realmente en el checkout del producto. La selección de Stripe no demuestra que Apple Pay esté operativo.
+4. Verificar la entrega del ZIP y el recibo mediante el procedimiento de prueba admitido por las plataformas. Una descarga gratuita no acredita un cobro; las pruebas no se registran como ingresos comerciales.
+5. Revisar el resultado y decidir la publicación del producto. Hasta entonces, mantener el estado **Invisible** y no anunciar el enlace como compra operativa.
+6. Registrar únicamente pedidos e ingresos comprobados. Si cambia un estado, actualizar este documento y `business.json` con la fecha de la nueva evidencia.
+
+## Alcance del registro público
+
+Aquí se registran estados de configuración y metadatos de la oferta. Los archivos completos de pago se conservan fuera del repositorio. No se incluyen identificadores de Stripe, correos, direcciones, documentos de identidad, datos bancarios ni información de compradores.
+
+Los informes de investigación de GitHub conservan el estado de su primera ejecución. Sus listas vacías de acciones comerciales describen lo que hizo aquel rastreador; el estado posterior de la tienda se consulta en este documento y en `business.json`.

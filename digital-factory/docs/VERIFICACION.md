@@ -18,6 +18,8 @@ El flujo de GitHub vuelve a ejecutar estas pruebas antes de cada investigación.
 
 ## Entrega comercial
 
-El producto original se entrega al titular como PDF de **12 páginas** y un ZIP con **ocho archivos** de producto y lanzamiento. Se han comprobado el texto extraíble, el ajuste del contenido a página, la tabla del ejemplo, los nombres de archivos y la identidad entre el PDF independiente y el incluido en el ZIP. Los ejemplos son ficticios y el registro de clientes está vacío.
+La entrega inicial al titular incluía un PDF de **12 páginas** y un ZIP con **ocho archivos** de producto y lanzamiento. Se comprobaron el texto extraíble, el ajuste del contenido a página, la tabla del ejemplo, los nombres de archivos y la identidad entre el PDF independiente y el incluido en aquel ZIP. Los ejemplos son ficticios y el registro de clientes está vacío. El archivo cargado después en Payhip es un ZIP preparado para el comprador, de aproximadamente 87 KB, separado del paquete inicial de lanzamiento.
 
-La comprobación editorial no valida demanda. El precio de 19 € es experimental; la tienda y los cobros quedan pendientes. Los tres guiones de promoción son textos para grabar, no vídeos ya producidos o publicados.
+La comprobación editorial no valida demanda. El precio de 19 € ya está guardado y sigue siendo experimental. Payhip está accesible y Solicitud Clara está guardado como Invisible, con portada y muestra PDF de dos páginas. Stripe está elegido, pero su conexión está pendiente de autenticación de acceso; Apple Pay y la entrega posterior al pago no se han verificado. No hay ventas registradas. El [estado de la tienda](ESTADO_TIENDA.md) detalla lo guardado y las confirmaciones legales y fiscales pendientes.
+
+Los tres guiones de promoción son textos para grabar, no vídeos ya producidos o publicados.

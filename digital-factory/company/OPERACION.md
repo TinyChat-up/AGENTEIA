@@ -18,11 +18,15 @@ El primer objetivo comercial es una venta o comisión verificable. Es un criteri
 
 La búsqueda técnica se ejecuta mediante Python sin bibliotecas externas. El análisis comercial y la creación se realizan durante el trabajo con el asistente; no se anuncia un agente de IA permanente que no esté conectado.
 
-## Primera oferta candidata
+## Primera oferta preparada
 
-**De una petición de cliente a una propuesta y su seguimiento.** Un kit descargable con una secuencia de trabajo, documentos editables, ejemplos ficticios y controles para utilizar un asistente de IA que el comprador ya tenga. El cliente propuesto es un profesional que prepara propuestas de servicios y atiende a sus clientes por correo.
+**Solicitud Clara.** Un kit descargable para pasar de una petición de cliente a una propuesta y su seguimiento, con una secuencia de trabajo, documentos editables, ejemplos ficticios y controles para utilizar un asistente de IA que el comprador ya tenga. El cliente propuesto es un profesional que prepara propuestas de servicios y atiende a sus clientes por correo.
 
-Precio de experimento propuesto: **19 € de pago único**, sujeto a configuración de impuestos/condiciones de venta y revisión del titular. No está publicado ni se ha probado disposición a pagar. No se vende una suscripción a IA ni se incluye acceso a un modelo.
+Precio guardado en Payhip: **19 € de pago único**, con impuestos incluidos en la configuración. Es un precio experimental; no se ha probado disposición a pagar. El producto `YFXl3` está guardado como **Invisible (privado)** en la tienda Poketeam, en Spanish. Tiene ZIP de aproximadamente 87 KB, portada y muestra PDF de dos páginas. Su [URL de referencia](https://payhip.com/b/YFXl3) no debe anunciarse aún como compra pública operativa. No se vende una suscripción a IA ni se incluye acceso a un modelo.
+
+Payhip está accesible en el plan **Free Forever, 0 € al mes más 5 % por venta**, además de las comisiones del procesador. Stripe está elegido; la conexión sigue incompleta por autenticación de acceso pendiente. Apple Pay no se ha verificado en checkout y no hay ventas ni una prueba de entrega posterior al pago. Véase el [estado detallado de la tienda](../docs/ESTADO_TIENDA.md).
+
+Se han guardado la gestión de IVA UE/UK, el recibo en español y una pregunta Legal de acceso inmediato aplicada solo a `YFXl3`. La identidad legal y la fiscalidad del vendedor requieren confirmación; esos ajustes no demuestran un cumplimiento jurídico completo.
 
 El material completo se conserva de forma privada. Este repositorio público contiene únicamente el código de investigación y la documentación de arranque. No contiene archivos de pago, contraseñas, datos bancarios o de clientes.
 
@@ -39,12 +43,12 @@ Umbral propuesto para revisar el experimento: 20 personas del público objetivo 
 
 ## Qué queda por conectar
 
-- **Tienda y cobro:** elegir una cuenta del titular y completar su configuración. La entrega de un descargable debe probarse antes de poner un enlace de compra real.
+- **Tienda y cobro:** completar la autenticación de acceso y la conexión de Stripe a Payhip. El producto permanece privado. Verificar los métodos de pago que realmente aparezcan y la entrega del descargable mediante el procedimiento de prueba admitido por las plataformas; Apple Pay y la entrega posterior al pago siguen pendientes.
 - **Afiliación:** seleccionar programas que el negocio pueda solicitar y demostrar; no hay enlaces aprobados en esta entrega.
 - **Canal de captación:** preparar una muestra y una demostración. No enviar mensajes ni publicar en redes sin un canal identificado y autorizado.
 - **IA continua:** pendiente de elegir una vía de uso con límites y presupuesto conocidos; no utilizar una clave de API facturable por defecto.
-- **Gestión del titular:** identidad de negocio, condiciones de venta y situación fiscal antes de operar. Este archivo no constituye una empresa ni sustituye esos trámites.
+- **Gestión del titular:** confirmar identidad legal, condiciones de venta y situación fiscal. La pregunta Legal de acceso inmediato y la gestión de IVA guardadas son ajustes de plataforma; no sustituyen esa revisión ni constituyen por sí mismas una empresa.
 
 ## Revisión semanal
 
-Consultar el último informe de investigación, revisar una oportunidad, comprobar el estado de la oferta y registrar solo ingresos confirmados. Los canales, las ventas y la ejecución continua de IA se marcan como pendientes hasta que exista evidencia.
+Consultar el último informe de investigación, revisar una oportunidad, comprobar el [estado de la oferta y sus pendientes](../docs/ESTADO_TIENDA.md) y registrar solo ingresos confirmados. Distinguir la tienda preparada de un canal de cobro operativo: Payhip y el producto privado ya están guardados, pero la conexión de pagos y su verificación están pendientes. La ejecución continua de IA no está conectada.

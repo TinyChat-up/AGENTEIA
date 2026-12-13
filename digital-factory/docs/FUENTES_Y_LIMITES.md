@@ -12,7 +12,7 @@ Consulta: 13 de diciembre de 2026.
 
 ## Venta y uso de IA
 
-- [Payhip, tarifas oficiales](https://payhip.com/pricing): el plan sin cuota mensual indica una comisión del 5 % por venta, además de las comisiones de Stripe/PayPal. Es una opción propuesta, no una cuenta abierta ni un contrato aceptado en este proyecto.
+- [Payhip, tarifas oficiales](https://payhip.com/pricing): el plan sin cuota mensual indica una comisión del 5 % por venta, además de las comisiones del procesador. La tienda ya es accesible con Free Forever y un producto guardado como Invisible; la conexión de Stripe sigue pendiente de autenticación de acceso. El [estado de la tienda](ESTADO_TIENDA.md) distingue lo configurado de los pagos y la entrega aún no verificados.
 - [Claude Code, control de uso y costes](https://code.claude.com/docs/en/costs): el uso por API y el uso incluido en suscripciones tienen condiciones distintas. No se ha conectado una API de IA ni activado consumo adicional.
 
 ## Qué no demuestra el informe

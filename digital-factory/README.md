@@ -7,6 +7,7 @@ Base operativa iniciada el **13 de diciembre de 2026**. El objetivo es probar un
 | Área | Documento o resultado |
 |---|---|
 | Qué vendemos y cómo lo probamos | [Operación inicial](company/OPERACION.md) |
+| Configuración real de tienda y pagos | [Estado de la tienda al 13 de diciembre](docs/ESTADO_TIENDA.md) |
 | Por qué hemos elegido la primera oferta | [Comparación comercial de tres alternativas](company/PRIMERA_OFERTA.md) |
 | Muestra que puede compartirse | [Petición de cliente: primera ficha](company/MUESTRA_GRATUITA.md) |
 | Primera búsqueda real | [Informe de 20 repositorios](reports/research-latest.md) |
@@ -16,9 +17,11 @@ Base operativa iniciada el **13 de diciembre de 2026**. El objetivo es probar un
 
 ## Primera oferta
 
-**Solicitud Clara:** kit descargable para convertir una petición de cliente en preguntas, respuesta, alcance, presupuesto y seguimiento. Incluye ocho flujos conectados, plantillas editables y un ejemplo ficticio completo. El precio propuesto de **19 €** es una hipótesis para probar, no un precio validado por compradores.
+**Solicitud Clara:** kit descargable para convertir una petición de cliente en preguntas, respuesta, alcance, presupuesto y seguimiento. Incluye ocho flujos conectados, plantillas editables y un ejemplo ficticio completo. Se ha guardado un precio de **19 € de pago único**, con impuestos incluidos en la configuración de Payhip. Sigue siendo un precio experimental, sin validación de compradores.
 
-El PDF y los archivos completos se entregan al titular por separado. Aquí se publica una muestra y la documentación de arranque. La tienda, el cobro y la entrega al comprador están pendientes de configurar. No hay ventas registradas para este proyecto.
+La tienda Payhip ya es accesible y muestra el nombre **Poketeam**, con idioma Spanish. El producto está guardado como **Invisible (privado)**, con ZIP de aproximadamente 87 KB, portada y muestra PDF de dos páginas. Su identificador es `YFXl3`; la [URL del producto](https://payhip.com/b/YFXl3) se registra como referencia y todavía no es un enlace de compra público operativo. Los archivos completos de pago se mantienen fuera de este repositorio.
+
+El plan seleccionado es **Free Forever: 0 € al mes y 5 % por venta**, más las comisiones del procesador. Stripe está elegido, pero su conexión a Payhip no ha terminado: queda pendiente la autenticación de acceso. Apple Pay no está verificado en checkout. Se han guardado el recibo en español, la gestión de IVA UE/UK y una pregunta Legal de acceso inmediato aplicada solo a este producto; estos ajustes no acreditan un cumplimiento jurídico completo. La identidad legal y la situación fiscal del vendedor siguen pendientes de confirmar. No hay ventas ni una prueba de entrega posterior al pago. El detalle se conserva en [Estado de la tienda](docs/ESTADO_TIENDA.md).
 
 ## Qué hace la automatización
 
@@ -31,11 +34,11 @@ La ejecución usa un runner estándar de un repositorio público, Python sin dep
 ## Decisiones que siguen requiriendo trabajo
 
 1. Revisar la utilidad, dependencias, licencias y encaje comercial de un candidato antes de reutilizarlo.
-2. Terminar la configuración de tienda y cobro del titular y probar la descarga después de una compra.
+2. Completar la autenticación de acceso y la conexión de Stripe, confirmar identidad legal y fiscalidad, y verificar pago y entrega mediante el procedimiento admitido por las plataformas antes de dar el proceso por operativo.
 3. Mostrar la muestra y la oferta a personas del público objetivo, con un canal autorizado.
 4. Registrar únicamente compras, comisiones y costes comprobados. Los datos personales de clientes se conservan fuera de este repositorio público.
 
-La IA ayuda durante las sesiones de trabajo. No hay un agente permanente de IA, publicaciones en redes, anuncios o cuentas comerciales conectados a este workflow.
+La IA ayuda durante las sesiones de trabajo. Payhip se prepara por separado; este workflow de investigación no gestiona la tienda. No hay un agente permanente de IA, publicaciones en redes ni anuncios conectados al workflow.
 
 ## Uso técnico opcional
 
@@ -47,4 +50,4 @@ python3 -m unittest discover -s tests -v
 python3 scripts/research.py scan --config config/research.json --output .run-reports
 ```
 
-El token de GitHub es opcional para una prueba local y nunca debe escribirse en archivos del repositorio. La configuración de búsquedas está en [research.json](config/research.json) y el estado comercial inicial en [business.json](config/business.json).
+El token de GitHub es opcional para una prueba local y nunca debe escribirse en archivos del repositorio. La configuración de búsquedas está en [research.json](config/research.json) y el estado comercial registrado en [business.json](config/business.json). Los informes de `reports/` son evidencia histórica de la primera búsqueda; no representan el estado posterior de la tienda.

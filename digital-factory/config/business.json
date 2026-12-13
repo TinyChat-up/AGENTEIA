@@ -1,21 +1,73 @@
 {
   "schema_version": 1,
+  "status_as_of_date": "2026-12-13",
   "internal_name": "Digital Factory",
   "public_brand_verified": false,
   "additional_paid_services_budget_eur": 0,
-  "backend_for_customer_data": "none",
+  "backend_for_customer_data": "no_custom_backend",
   "ai_api_enabled": false,
   "automatic_product_publication_enabled": false,
   "sales_channels_configured": [],
+  "sales_channels_prepared": [
+    {
+      "provider": "Payhip",
+      "status": "accessible_private_product_saved_payments_pending",
+      "store_display_name": "Poketeam",
+      "store_language": "Spanish",
+      "plan": {
+        "name": "Free Forever",
+        "monthly_fee_eur": 0,
+        "payhip_transaction_fee_percent": 5,
+        "payment_processor_fees_additional": true
+      },
+      "payment_processor": {
+        "provider": "Stripe",
+        "selected": true,
+        "connection_completed": false,
+        "connection_status": "authentication_pending",
+        "apple_pay_checkout_verified": false
+      },
+      "saved_settings": {
+        "prices_include_taxes": true,
+        "eu_uk_vat_management_enabled": true,
+        "receipt_language": "Spanish",
+        "immediate_access_legal_question": {
+          "saved": true,
+          "applies_only_to_product_id": "YFXl3",
+          "legal_compliance_confirmed": false
+        }
+      }
+    }
+  ],
   "affiliate_programs_approved": [],
   "revenue_confirmed_eur": 0,
   "revenue_status": "no_sales_recorded_for_this_project",
+  "completed_sales_count": 0,
+  "seller_legal_identity_confirmed": false,
+  "seller_tax_status_confirmed": false,
   "first_offer": {
     "id": "client-proposal-kit-v1",
-    "status": "draft_for_validation",
-    "working_title": "De la petición del cliente a la propuesta y el seguimiento",
+    "status": "saved_private_payments_pending",
+    "working_title": "Solicitud Clara",
     "test_price_eur": 19,
+    "currency": "EUR",
+    "billing": "one_time",
+    "price_saved_in_store": true,
     "price_validated": false,
+    "payhip": {
+      "product_id": "YFXl3",
+      "product_url": "https://payhip.com/b/YFXl3",
+      "visibility": "Invisible",
+      "public_purchase_available": false
+    },
+    "uploaded_assets": {
+      "buyer_zip": true,
+      "buyer_zip_approx_size_kb": 87,
+      "cover": true,
+      "sample_pdf": true,
+      "sample_pdf_pages": 2
+    },
+    "post_payment_delivery_test_performed": false,
     "public_paid_asset_path": null
   },
   "ios_status": "later_stage"
