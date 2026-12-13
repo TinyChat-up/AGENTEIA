@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.run-reports/
+.env
+.env.*
+private/
+backups/

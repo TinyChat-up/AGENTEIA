@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "internal_name": "Digital Factory",
+  "public_brand_verified": false,
+  "additional_paid_services_budget_eur": 0,
+  "backend_for_customer_data": "none",
+  "ai_api_enabled": false,
+  "automatic_product_publication_enabled": false,
+  "sales_channels_configured": [],
+  "affiliate_programs_approved": [],
+  "revenue_confirmed_eur": 0,
+  "revenue_status": "no_sales_recorded_for_this_project",
+  "first_offer": {
+    "id": "client-proposal-kit-v1",
+    "status": "draft_for_validation",
+    "working_title": "De la petición del cliente a la propuesta y el seguimiento",
+    "test_price_eur": 19,
+    "price_validated": false,
+    "public_paid_asset_path": null
+  },
+  "ios_status": "later_stage"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "observed_at_utc": "2026-12-13T21:53:43Z",
+  "candidates": 7,
+  "rejected": 13,
+  "report_sha256": {
+    "research-latest.json": "f222cee60bd1bd027e64c1622119f1d3d64f8d286c1f13cb924aff0ca3b19dda",
+    "research-latest.md": "9138d187bed45eaf55de7d802a45d4dcd14abd6921f614c3e229417eafb1de6a",
+    "research-latest.csv": "4663e0399fa277450e690e927325fa716e2602551fc61ddcbc18e9174001049a"
+  },
+  "business_actions_performed": false
+}

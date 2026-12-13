@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "queries": [
+    {"label": "Herramientas CSV", "q": "topic:csv language:JavaScript archived:false stars:>20"},
+    {"label": "Herramientas PDF", "q": "topic:pdf language:JavaScript archived:false stars:>50"},
+    {"label": "Productividad Swift", "q": "topic:productivity language:Swift archived:false stars:>20"},
+    {"label": "Nonogramas", "q": "topic:nonogram archived:false stars:>20"}
+  ],
+  "per_query": 5,
+  "max_candidates": 20,
+  "inactive_days": 730,
+  "timeout_seconds": 10,
+  "max_retries": 1
+}

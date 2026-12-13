@@ -1,0 +1,1082 @@
+{
+  "schema_version": 1,
+  "scanner_version": "1.0.0",
+  "status": "completed",
+  "generated_at_utc": "2026-12-13T21:53:43Z",
+  "synthetic_data": false,
+  "scope": "Criba limitada a las consultas y primera página configuradas; no es un inventario exhaustivo de GitHub.",
+  "methodology": {
+    "score_label": "Prioridad técnica; demanda no validada",
+    "score_maximum": 100,
+    "score_weights": {
+      "license": 40,
+      "maintenance": 35,
+      "language_proxy": 20,
+      "size_proxy": 5
+    },
+    "score_rule": "Licencia detectada y archivo recuperado: 40. Push ≤90d:35, ≤365d:25, resto activo:10. Swift/Objective-C:20; JS/TS/HTML/CSS/Dart:15; C/C++/C#:10; otro:5; sin dato:0. Tamaño ≤20.000KB:5, ≤100.000KB:2, resto/sin dato:0.",
+    "inactive_after_days": 730,
+    "permissive_license_candidates": [
+      "MIT",
+      "BSD-2-Clause",
+      "BSD-3-Clause",
+      "Apache-2.0"
+    ],
+    "commercial_rights_guaranteed": false,
+    "dependencies_reviewed": false,
+    "assets_reviewed": false,
+    "market_research_performed": false,
+    "applications_compiled": false
+  },
+  "query_results": [
+    {
+      "label": "Herramientas CSV",
+      "query": "topic:csv language:JavaScript archived:false stars:>20 is:public",
+      "api_url": "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1",
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "items_returned": 5,
+      "total_count": 99,
+      "incomplete_results": false
+    },
+    {
+      "label": "Herramientas PDF",
+      "query": "topic:pdf language:JavaScript archived:false stars:>50 is:public",
+      "api_url": "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1",
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "items_returned": 5,
+      "total_count": 170,
+      "incomplete_results": false
+    },
+    {
+      "label": "Productividad Swift",
+      "query": "topic:productivity language:Swift archived:false stars:>20 is:public",
+      "api_url": "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1",
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "items_returned": 5,
+      "total_count": 243,
+      "incomplete_results": false
+    },
+    {
+      "label": "Nonogramas",
+      "query": "topic:nonogram archived:false stars:>20 is:public",
+      "api_url": "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1",
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "items_returned": 5,
+      "total_count": 8,
+      "incomplete_results": false
+    }
+  ],
+  "repositories_inspected": 20,
+  "skipped": {
+    "invalid_metadata": 0,
+    "non_public": 0,
+    "candidate_limit": 0
+  },
+  "requests_made": 21,
+  "candidates": [
+    {
+      "repository": "danielbilek/writemd",
+      "repository_url": "https://github.com/danielbilek/writemd",
+      "description": "Native macOS Markdown editor with appearance profiles, Vim mode, and local spell checking.",
+      "language": "Swift",
+      "size_kb": 4034,
+      "stars_observed": 89,
+      "pushed_at_utc": "2026-12-13T20:49:01Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Productividad Swift"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/danielbilek/writemd/license",
+        "file_retrieved": true,
+        "spdx_id": "Apache-2.0",
+        "html_url": "https://github.com/danielbilek/writemd/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "8a1ca84092bc218285d15e976d627cd8c5c7768730ce173923c17937a46a3bad",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/danielbilek/writemd",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 100,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 20,
+          "size_adaptation_proxy": 5
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "qeude/Defi",
+      "repository_url": "https://github.com/qeude/Defi",
+      "description": "A fast, native scrollable-tiling window manager for macOS, inspired by Niri.",
+      "language": "Swift",
+      "size_kb": 67788,
+      "stars_observed": 248,
+      "pushed_at_utc": "2026-12-13T21:18:41Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Productividad Swift"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/qeude/Defi/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/qeude/Defi/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "e7f2ebf927d9ecf713a08679a4784e46b0f778f2ef4013f5dba08b94dd9fe507",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/qeude/Defi",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 97,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 20,
+          "size_adaptation_proxy": 2
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "GGboya/dsh-paper-reader",
+      "repository_url": "https://github.com/GGboya/dsh-paper-reader",
+      "description": "DeepSeek Harness (dsh) 插件:论文伴读工作台 —— PDF 转录 / 检索 / 流式问答 + 内置阅读器页面。",
+      "language": "JavaScript",
+      "size_kb": 18005,
+      "stars_observed": 71,
+      "pushed_at_utc": "2026-12-13T17:47:20Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas PDF"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/GGboya/dsh-paper-reader/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/GGboya/dsh-paper-reader/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "f8ca996fa5d1f9c9df0312f2a4e4c49716b310907c6b1abf65405e2fb3b4f233",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/GGboya/dsh-paper-reader",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 95,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 15,
+          "size_adaptation_proxy": 5
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "yanxxl/X-tools",
+      "repository_url": "https://github.com/yanxxl/X-tools",
+      "description": "X-Tools 是一个免费，开源的本地资料库浏览和管理工具。",
+      "language": "JavaScript",
+      "size_kb": 18633,
+      "stars_observed": 113,
+      "pushed_at_utc": "2026-12-13T12:55:47Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas PDF"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/yanxxl/X-tools/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/yanxxl/X-tools/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "2b05477d6440aa5187124eab1bb824298b15b58ed34b5de184c0ca24ce447cca",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/yanxxl/X-tools",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 95,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 15,
+          "size_adaptation_proxy": 5
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "microlinkhq/browserless",
+      "repository_url": "https://github.com/microlinkhq/browserless",
+      "description": "The headless Chrome/Chromium driver on top of Puppeteer. Take screenshots, generate PDFs, extract text and HTML with a production-ready API.",
+      "language": "JavaScript",
+      "size_kb": 32904,
+      "stars_observed": 1847,
+      "pushed_at_utc": "2026-12-13T19:48:38Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas PDF"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/microlinkhq/browserless/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/microlinkhq/browserless/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "sha256": "b9ce4bf666d507b7167cd0ba3647a2b36f7169f17c476b15256cc8036e2e27d7",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/microlinkhq/browserless",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 92,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 15,
+          "size_adaptation_proxy": 2
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "cofacts/opendata",
+      "repository_url": "https://github.com/cofacts/opendata",
+      "description": "Open data of Cofacts collaborative fact-checking database",
+      "language": "JavaScript",
+      "size_kb": 436545,
+      "stars_observed": 53,
+      "pushed_at_utc": "2026-12-13T16:41:14Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas CSV"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/cofacts/opendata/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/cofacts/opendata/blob/master/LICENSE",
+        "path": "LICENSE",
+        "sha256": "8393c234a8564bf42ba7dd1b41e7be6738d584d5cdb5f539e77926cd7b0a564a",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/cofacts/opendata",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 90,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 15,
+          "size_adaptation_proxy": 0
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    },
+    {
+      "repository": "SmilingWayne/puzzlekit",
+      "repository_url": "https://github.com/SmilingWayne/puzzlekit",
+      "description": "A Python Library with solvers for 137 logic puzzles from puzz.link URLs with Rust cspuz.",
+      "language": "Python",
+      "size_kb": 14593,
+      "stars_observed": 37,
+      "pushed_at_utc": "2026-12-10T15:52:54Z",
+      "days_since_push": 3,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Nonogramas"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "candidate_pending_review",
+      "reasons": [
+        "Candidato técnico. Pendiente revisar licencia completa, dependencias, recursos, marcas y adaptación."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/SmilingWayne/puzzlekit/license",
+        "file_retrieved": true,
+        "spdx_id": "MIT",
+        "html_url": "https://github.com/SmilingWayne/puzzlekit/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "44f902960f9ed906a82348f9949d74e33ce46874366683eed2810011621f06bb",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/SmilingWayne/puzzlekit",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": {
+        "total": 85,
+        "maximum": 100,
+        "components": {
+          "license_signal": 40,
+          "maintenance_signal": 35,
+          "language_adaptation_proxy": 5,
+          "size_adaptation_proxy": 5
+        },
+        "label": "Prioridad técnica; demanda no validada",
+        "limitation": "No se ha compilado, auditado ni medido el esfuerzo real de adaptación."
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "repository": "breck7/scroll",
+      "repository_url": "https://github.com/breck7/scroll",
+      "description": "A language for scientists of all ages.",
+      "language": "JavaScript",
+      "size_kb": 52941,
+      "stars_observed": 490,
+      "pushed_at_utc": "2026-12-13T19:08:58Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas CSV"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/breck7/scroll/license",
+        "file_retrieved": true,
+        "spdx_id": "NOASSERTION",
+        "html_url": "https://github.com/breck7/scroll/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "sha256": "9c6479123f32a1ed50d9a0af203dfe8972e65035b0cdeef436b5f8d0924517fe",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/breck7/scroll",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "CedricBonjour/nanocell-csv",
+      "repository_url": "https://github.com/CedricBonjour/nanocell-csv",
+      "description": "A free csv file viewer & editor",
+      "language": "JavaScript",
+      "size_kb": 9444,
+      "stars_observed": 305,
+      "pushed_at_utc": "2026-12-13T18:29:03Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas CSV"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/CedricBonjour/nanocell-csv/license",
+        "file_retrieved": true,
+        "spdx_id": "NOASSERTION",
+        "html_url": "https://github.com/CedricBonjour/nanocell-csv/blob/main/LICENSE.md",
+        "path": "LICENSE.md",
+        "sha256": "e0a57f90f68b18b4fa500037ca1642c8ee5e0f22bcfa0ca284654ec3579158a1",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/CedricBonjour/nanocell-csv",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "Creckeryop/PiCrest",
+      "repository_url": "https://github.com/Creckeryop/PiCrest",
+      "description": "Nonogram game for PlayStation Vita",
+      "language": "Lua",
+      "size_kb": 4486,
+      "stars_observed": 26,
+      "pushed_at_utc": "2022-07-25T18:56:37Z",
+      "days_since_push": 1602,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Nonogramas"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Sin push observado durante más de 730 días; se descarta por inactividad, no por una declaración del autor."
+      ],
+      "license": {
+        "requested": false,
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/Creckeryop/PiCrest",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "halfburnttoast/Dungeon-Cross",
+      "repository_url": "https://github.com/halfburnttoast/Dungeon-Cross",
+      "description": "A Python-based reimplementation of Zachtronic's Dungeons and Diagrams",
+      "language": "Python",
+      "size_kb": 40252,
+      "stars_observed": 40,
+      "pushed_at_utc": "2023-05-29T15:08:15Z",
+      "days_since_push": 1294,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Nonogramas"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Sin push observado durante más de 730 días; se descarta por inactividad, no por una declaración del autor."
+      ],
+      "license": {
+        "requested": false,
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/halfburnttoast/Dungeon-Cross",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "ivanvit100/DownloadLib",
+      "repository_url": "https://github.com/ivanvit100/DownloadLib",
+      "description": "DownloadLib — это расширение для браузера, позволяющее скачивать мангу с порталов MangaLib и RanobeLib в форматах FB2, EPUB, MOBI, PDF, TXT и JPEG.",
+      "language": "JavaScript",
+      "size_kb": 5326,
+      "stars_observed": 54,
+      "pushed_at_utc": "2026-12-13T19:49:41Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas PDF"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "No se pudo recuperar el archivo de licencia; requiere revisión manual.",
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/ivanvit100/DownloadLib/license",
+        "file_retrieved": false,
+        "spdx_id": null,
+        "html_url": null,
+        "path": null,
+        "sha256": null,
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "not_found_or_not_available"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/ivanvit100/DownloadLib",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "josesiqueira/zotero-watch-folder",
+      "repository_url": "https://github.com/josesiqueira/zotero-watch-folder",
+      "description": "Zotero plugin: watch a folder and auto-import PDFs with metadata, dedup, smart rules, and optional two-way collection sync with safe delete.",
+      "language": "JavaScript",
+      "size_kb": 4252,
+      "stars_observed": 64,
+      "pushed_at_utc": "2026-12-13T17:51:41Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas PDF"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/josesiqueira/zotero-watch-folder/license",
+        "file_retrieved": true,
+        "spdx_id": "GPL-3.0",
+        "html_url": "https://github.com/josesiqueira/zotero-watch-folder/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Apdf+language%3AJavaScript+archived%3Afalse+stars%3A%3E50+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/josesiqueira/zotero-watch-folder",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "lendl/quiet-grid",
+      "repository_url": "https://github.com/lendl/quiet-grid",
+      "description": "Privacy focus logic puzzle app for Android, Iphone and Ipad. No ads, no account, fully offline.",
+      "language": "Kotlin",
+      "size_kb": 92933,
+      "stars_observed": 61,
+      "pushed_at_utc": "2026-12-12T10:05:08Z",
+      "days_since_push": 1,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Nonogramas"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/lendl/quiet-grid/license",
+        "file_retrieved": true,
+        "spdx_id": "GPL-3.0",
+        "html_url": "https://github.com/lendl/quiet-grid/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/lendl/quiet-grid",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "mbloch/mapshaper",
+      "repository_url": "https://github.com/mbloch/mapshaper",
+      "description": "Tools for editing Shapefile, GeoJSON, TopoJSON and CSV files",
+      "language": "JavaScript",
+      "size_kb": 197411,
+      "stars_observed": 4222,
+      "pushed_at_utc": "2026-12-13T18:39:43Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas CSV"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/mbloch/mapshaper/license",
+        "file_retrieved": true,
+        "spdx_id": "NOASSERTION",
+        "html_url": "https://github.com/mbloch/mapshaper/blob/master/LICENSE",
+        "path": "LICENSE",
+        "sha256": "13c471adb52fa94f41af499838778f020ccd59af07afb46f9f4ba43ff122a429",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/mbloch/mapshaper",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "OmniNull/OmniWM",
+      "repository_url": "https://github.com/OmniNull/OmniWM",
+      "description": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.",
+      "language": "Swift",
+      "size_kb": 188854,
+      "stars_observed": 3862,
+      "pushed_at_utc": "2026-12-13T20:24:29Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Productividad Swift"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/OmniNull/OmniWM/license",
+        "file_retrieved": true,
+        "spdx_id": "GPL-2.0",
+        "html_url": "https://github.com/OmniNull/OmniWM/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/OmniNull/OmniWM",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "saurabhav88/EnviousWispr",
+      "repository_url": "https://github.com/saurabhav88/EnviousWispr",
+      "description": "Free, on-device AI dictation and meeting notes for macOS. Sub-second dictation with Parakeet and Whisper on Apple Silicon, plus optional AI polish. EnviousMeet (Beta): record calls with no bot, get who-said-what transcripts and AI summaries on your Mac. No account, no subscription, open source. Your audio never leaves your Mac.",
+      "language": "Swift",
+      "size_kb": 710634,
+      "stars_observed": 238,
+      "pushed_at_utc": "2026-12-13T21:51:50Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Productividad Swift"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/saurabhav88/EnviousWispr/license",
+        "file_retrieved": true,
+        "spdx_id": "GPL-3.0",
+        "html_url": "https://github.com/saurabhav88/EnviousWispr/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/saurabhav88/EnviousWispr",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "tsionyx/pynogram",
+      "repository_url": "https://github.com/tsionyx/pynogram",
+      "description": "Solve nonograms and visualize the process",
+      "language": "Python",
+      "size_kb": 2326,
+      "stars_observed": 32,
+      "pushed_at_utc": "2024-07-08T13:16:57Z",
+      "days_since_push": 888,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Nonogramas"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Sin push observado durante más de 730 días; se descarta por inactividad, no por una declaración del autor."
+      ],
+      "license": {
+        "requested": false,
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Anonogram+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/tsionyx/pynogram",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "VladimirKalachikhin/Galadriel-map",
+      "repository_url": "https://github.com/VladimirKalachikhin/Galadriel-map",
+      "description": "Raster tiles chartplotter",
+      "language": "JavaScript",
+      "size_kb": 481684,
+      "stars_observed": 23,
+      "pushed_at_utc": "2026-12-13T18:47:18Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Herramientas CSV"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/VladimirKalachikhin/Galadriel-map/license",
+        "file_retrieved": true,
+        "spdx_id": "NOASSERTION",
+        "html_url": "https://github.com/VladimirKalachikhin/Galadriel-map/blob/master/LICENSE.md",
+        "path": "LICENSE.md",
+        "sha256": "c9fa234b187684613621ea15772a5f06d4caa33995bbb6ea2806a0fde80da48c",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Acsv+language%3AJavaScript+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/VladimirKalachikhin/Galadriel-map",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    },
+    {
+      "repository": "wrr-studio/OpenBar",
+      "repository_url": "https://github.com/wrr-studio/OpenBar",
+      "description": "The Dynamic Island for your AI agents. Claude Code, Codex and more in your Mac's notch, plus a full menu bar toolkit.",
+      "language": "Swift",
+      "size_kb": 532630,
+      "stars_observed": 90,
+      "pushed_at_utc": "2026-12-13T20:44:13Z",
+      "days_since_push": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "matched_queries": [
+        "Productividad Swift"
+      ],
+      "observed_at_utc": "2026-12-13T21:53:43Z",
+      "status": "rejected",
+      "reasons": [
+        "Licencia no identificada entre MIT, BSD-2/3 y Apache-2.0; fuera de esta primera criba."
+      ],
+      "license": {
+        "requested": true,
+        "api_url": "https://api.github.com/repos/wrr-studio/OpenBar/license",
+        "file_retrieved": true,
+        "spdx_id": "GPL-3.0",
+        "html_url": "https://github.com/wrr-studio/OpenBar/blob/main/LICENSE",
+        "path": "LICENSE",
+        "sha256": "6b4da0b606f964a03ab8d1efca249fba7c46fe66b4684616467b8d3b52431d6a",
+        "dependencies_reviewed": false,
+        "assets_reviewed": false,
+        "commercial_clearance": false,
+        "status": "file_retrieved_pending_review"
+      },
+      "evidence": {
+        "metadata_source": "GitHub REST repository search",
+        "metadata_search_urls": [
+          "https://api.github.com/search/repositories?q=topic%3Aproductivity+language%3ASwift+archived%3Afalse+stars%3A%3E20+is%3Apublic&sort=updated&order=desc&per_page=5&page=1"
+        ],
+        "metadata_followup_url": "https://api.github.com/repos/wrr-studio/OpenBar",
+        "metadata_followup_requested": false,
+        "repository_url_constructed_from_validated_full_name": true,
+        "code_cloned": false,
+        "code_executed": false,
+        "demand_validated": false
+      },
+      "technical_priority": null
+    }
+  ],
+  "business_state": {
+    "offers": [],
+    "revenue": [],
+    "integrations": []
+  }
+}

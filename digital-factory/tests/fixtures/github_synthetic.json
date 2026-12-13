@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "note": "Datos inventados exclusivamente para pruebas unitarias; no son resultados de investigación.",
+  "repository": {
+    "full_name": "example-owner/sample-tool",
+    "private": false,
+    "visibility": "public",
+    "description": "Herramienta ficticia para verificar el escáner.",
+    "language": "JavaScript",
+    "size": 500,
+    "stargazers_count": 123,
+    "pushed_at": "2026-12-01T10:00:00Z",
+    "archived": false,
+    "disabled": false,
+    "fork": false
+  },
+  "license": {
+    "license": {"spdx_id": "MIT"},
+    "path": "LICENSE",
+    "html_url": "https://github.com/example-owner/sample-tool/blob/main/LICENSE",
+    "encoding": "base64",
+    "content": "U3ludGhldGljIGxpY2Vuc2UgZml4dHVyZSBvbmx5Lg=="
+  }
+}

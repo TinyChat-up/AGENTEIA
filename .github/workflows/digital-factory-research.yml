@@ -1,0 +1,56 @@
+name: Digital Factory - investigar oportunidades
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - digital-factory/**
+      - .github/workflows/digital-factory-research.yml
+  schedule:
+    - cron: '17 8 * * 1-5'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: digital-factory-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    # Los runners estándar de repos públicos son gratuitos. Si cambia la
+    # visibilidad, el trabajo se detiene hasta revisar presupuesto y permisos.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: digital-factory
+        shell: bash
+    steps:
+      - name: Obtener exclusivamente la base de esta empresa
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          sparse-checkout: digital-factory
+      - name: Comprobar el rastreador
+        run: python3 -m unittest discover -s tests -v
+      - name: Investigar fuentes públicas
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/research.py scan --config config/research.json --output .run-reports
+      - name: Mostrar el informe de esta ejecución
+        if: always()
+        run: |
+          if [ -f .run-reports/research-status.json ]; then
+            python3 -c 'import json;from pathlib import Path;p=Path(".run-reports/research-status.json");d=json.loads(p.read_text());print("Estado del rastreador:",d.get("status","sin dato"))' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f .run-reports/research-latest.md ]; then
+            cat .run-reports/research-latest.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+# No usa API de IA, no instala dependencias, no escribe en el repositorio,
+# no carga artifacts/caches y no publica productos ni modifica cuentas.
+# 08:17 UTC: 09:17 Madrid en invierno y 10:17 en verano. GitHub puede retrasar
+# las ejecuciones y desactiva schedules públicos tras 60 días sin actividad.
