@@ -51,4 +51,14 @@ Apoyos opcionales: leer el enunciado, representar con objetos o dibujos, dividir
 
 ## Estado
 
-Muestra textual usable en el aula. La versión gráfica Blue Ink de seis páginas A4 se ha encargado en Canva y requiere revisión antes de su distribución. No hay precio, ventas ni eficacia demostrada. Uso gratuito personal y en el aula; no se autoriza su reventa. No recopilar datos identificativos de menores.
+Muestra textual usable en el aula. Esta primera misión permanece en formato textual. La segunda misión dispone de una versión gráfica independiente. No hay precio, ventas ni eficacia demostrada. Uso gratuito personal y en el aula; no se autoriza su reventa. No recopilar datos identificativos de menores.
+
+## Expedición 02 — La isla de las cuatro puertas
+
+[Descargar el juego HTML gratuito](https://raw.githubusercontent.com/TinyChat-up/AGENTEIA/main/digital-factory/demos/criaturas-canalla/La_isla_de_las_cuatro_puertas.html) y abrirlo en un navegador compatible. Si se muestra el código, guardar el archivo con extensión .html y abrirlo desde el equipo.
+
+Ocho retos de suma, resta, multiplicación y reparto para reunir a Numo, Resta, Mica y Tilo. Juego cooperativo sin eliminación ni cronómetro. Incluye pistas, progreso, colección final y una opción de impresión de retos con solucionario separado. Sin cuentas, datos personales ni dependencias de red. El progreso se conserva solo durante la sesión.
+
+Pruebas del prototipo: Chromium, ocho respuestas correctas, respuesta incorrecta, pistas, cuatro desbloqueos, prevención de doble puntuación, reinicio, llamada a imprimir, ocho retos imprimibles, pantalla móvil de 390 px sin desbordamiento ni errores JavaScript. No se ha probado impresión física ni Safari, ni se ha evaluado con alumnado real.
+
+Se ha elaborado por separado un PDF A4 de seis páginas con cartas, fichas, pasaporte y soluciones. El objetivo del piloto es recoger información de docentes sobre utilidad, claridad y facilidad de preparación antes de decidir una oferta comercial. No hay ventas ni eficacia demostrada. Uso personal y de aula gratuito; no revender.
