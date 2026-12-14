@@ -1,0 +1,47 @@
+{
+  "id": "OPO-REEL-001",
+  "brand": "OpoCulter",
+  "network": "instagram",
+  "status": "queued",
+  "duration_seconds": 20,
+  "format": "1080x1920 30fps",
+  "design": {
+    "background": "deep forest green",
+    "foreground": "ivory",
+    "accent": "lime",
+    "typography": "adult, bold, uncluttered",
+    "visuals": "original vector shapes, large numbers, simple progress indicator; no photos needed"
+  },
+  "scenes": [
+    {
+      "seconds": "0-3",
+      "text": "¿Sabes calcularlo sin calculadora?"
+    },
+    {
+      "seconds": "3-8",
+      "text": "Un libro cuesta 60 €. Tiene un 20 % de descuento. ¿Cuánto pagas?",
+      "choices": [
+        "40 €",
+        "48 €",
+        "52 €"
+      ]
+    },
+    {
+      "seconds": "8-11",
+      "text": "Piensa…",
+      "visual": "three-second countdown"
+    },
+    {
+      "seconds": "11-16",
+      "text": "20 % de 60 = 12 €\n60 − 12 = 48 €"
+    },
+    {
+      "seconds": "16-20",
+      "text": "48 € · Respuesta B\nOpoCulter · Sigue practicando"
+    }
+  ],
+  "answer": "48 €; descuento de 12 €. Las opciones 40 y 52 son incorrectas.",
+  "caption": "Un reto original de cálculo mental para opositores de Maestros. El 20 % de 60 es 12: resta el descuento al precio inicial, 60 − 12 = 48 €. OpoCulter está en desarrollo. ¿Qué tema quieres practicar después? #OposicionesMaestros #CalculoMental #Matematicas #OpoCulter",
+  "rights": "Original. No material externo ni música sin licencia.",
+  "publication": "Do not publish directly; submit for ChatGPT review."
+}
