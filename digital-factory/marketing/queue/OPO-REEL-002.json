@@ -1,0 +1,53 @@
+{
+  "id": "OPO-REEL-002",
+  "brand": "OpoCulter",
+  "network": "instagram",
+  "status": "queued",
+  "template": "quiz_reel",
+  "duration_seconds": 20,
+  "format": "1080x1920 30fps",
+  "design": {
+    "background": "deep forest green",
+    "foreground": "ivory",
+    "accent": "lime",
+    "typography": "adult, bold, uncluttered",
+    "visuals": "Draw a rectangle with long sides labeled 8 cm and short sides labeled 5 cm; highlight its four edges during explanation. Reuse brand and timing from OPO-REEL-001, but adapt the question and explanation visuals to geometry. Never show a book, currency, discount, percent bar, or a misleading area fill. Use original vector graphics and synthetic sound effects only. Check full-size frames and avoid overlapping the answer cards."
+  },
+  "hook_chip": "RETO 002 · GEOMETRÍA",
+  "series_label": "Reto 002",
+  "recap": "Rectángulo: 8 cm × 5 cm",
+  "tip": "Perímetro = sumar los lados",
+  "cta": "Guárdalo para repasar",
+  "scenes": [
+    {
+      "seconds": "0-3",
+      "text": "¿Perímetro o área?"
+    },
+    {
+      "seconds": "3-8",
+      "text": "Rectángulo de 8 cm por 5 cm. ¿Cuánto mide su perímetro?",
+      "choices": [
+        "13 cm",
+        "26 cm",
+        "40 cm"
+      ]
+    },
+    {
+      "seconds": "8-11",
+      "text": "Piensa…",
+      "visual": "three-second countdown"
+    },
+    {
+      "seconds": "11-16",
+      "text": "8 + 5 = 13 cm\n13 × 2 = 26 cm"
+    },
+    {
+      "seconds": "16-20",
+      "text": "26 cm · Respuesta B\nOpoCulter · Sigue practicando"
+    }
+  ],
+  "answer": "26 cm. Hay dos lados de 8 cm y dos de 5 cm. 13 cm suma solo dos lados; 40 cm² es el área, no el perímetro.",
+  "caption": "¿Confundes área y perímetro? En un rectángulo de 8 cm por 5 cm, el perímetro es 2 × (8 + 5) = 26 cm. El área sería 40 cm². Un reto original para practicar la prueba común de Maestros. OpoCulter está en desarrollo. #OposicionesMaestros #Geometria #Matematicas #OpoCulter",
+  "rights": "Original. No material externo ni música sin licencia.",
+  "publication": "Do not publish directly; submit for ChatGPT review."
+}
