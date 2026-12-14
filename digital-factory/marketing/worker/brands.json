@@ -1,0 +1,32 @@
+{
+  "OpoCulter": {
+    "bg": "#0D3A2B",
+    "bg_deep": "#072519",
+    "fg": "#F6F1E4",
+    "accent": "#C9F23D",
+    "muted": "#8FB5A4",
+    "ink_on_accent": "#0B2A1E",
+    "wrong": "#E9806E",
+    "handle": "OpoCulter"
+  },
+  "Didáctica Canalla": {
+    "bg": "#F4EEDF",
+    "bg_deep": "#E8DFC9",
+    "fg": "#1E1B18",
+    "accent": "#E4572E",
+    "muted": "#7A6F60",
+    "ink_on_accent": "#FFFFFF",
+    "wrong": "#B23A2B",
+    "handle": "@didacticacanalla"
+  },
+  "_default": {
+    "bg": "#16181D",
+    "bg_deep": "#0C0D10",
+    "fg": "#F5F5F2",
+    "accent": "#FFC83D",
+    "muted": "#9AA0A8",
+    "ink_on_accent": "#16181D",
+    "wrong": "#E9806E",
+    "handle": "Digital Factory"
+  }
+}
