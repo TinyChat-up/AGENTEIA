@@ -1,4 +1,6 @@
-# Estilo audiovisual obligatorio — Cuaderno azul
+# Estilo audiovisual histórico — Cuaderno azul
+
+**Actualización del 15/12/2026:** para nuevos vídeos OpoCulter prevalece `../equipo/IDENTIDAD_VISUAL.md`. El fondo azul integral deja de ser obligatorio; se conserva este documento como referencia técnica para los trazos y el piloto OPO-REEL-002. No volver a programar ni renderizar piezas antiguas automáticamente.
 
 Decisión del propietario, 14 de diciembre de 2026. Aplicar a los nuevos reels de OpoCulter y a los nuevos encargos que soliciten este estilo. No sustituir por una pantalla verde, una interfaz de app o un fondo azul plano.
 
