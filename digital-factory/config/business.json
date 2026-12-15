@@ -1,88 +1,42 @@
 {
-  "schema_version": 1,
-  "status_as_of_date": "2026-12-14",
-  "status_recorded_at_utc": "2026-12-13T23:09:27Z",
+  "schema_version": 2,
+  "status_as_of_date": "2026-12-15",
   "internal_name": "Digital Factory",
-  "public_brand_verified": false,
+  "operating_mode": "joint_creation_with_owner",
   "additional_paid_services_budget_eur": 0,
   "backend_for_customer_data": "no_custom_backend",
   "ai_api_enabled": false,
   "automatic_product_publication_enabled": false,
-  "sales_channels_configured": [],
-  "sales_channels_prepared": [
+  "scheduled_work_enabled": false,
+  "divisions": [
     {
-      "provider": "Payhip",
-      "status": "accessible_private_product_saved_payments_pending",
-      "store_display_name": "Poketeam",
-      "store_language": "Spanish",
-      "plan": {
-        "name": "Free Forever",
-        "monthly_fee_eur": 0,
-        "payhip_transaction_fee_percent": 5,
-        "payment_processor_fees_additional": true
-      },
-      "payment_processor": {
-        "provider": "Stripe",
-        "selected": true,
-        "connection_completed": false,
-        "connection_status": "authentication_pending",
-        "apple_pay_checkout_verified": false
-      },
-      "saved_settings": {
-        "prices_include_taxes": true,
-        "eu_uk_vat_management_enabled": true,
-        "receipt_language": "Spanish",
-        "immediate_access_legal_question": {
-          "saved": true,
-          "applies_only_to_product_id": "YFXl3",
-          "legal_compliance_confirmed": false
-        }
-      }
+      "id": "didactica-canalla",
+      "catalog": []
+    },
+    {
+      "id": "opoculter",
+      "status": "independent_app_preserved",
+      "catalog": []
+    },
+    {
+      "id": "professional",
+      "catalog": []
+    },
+    {
+      "id": "apps",
+      "catalog": []
     }
   ],
-  "affiliate_programs_approved": [],
-  "revenue_confirmed_eur": 0,
-  "revenue_status": "no_sales_recorded_for_this_project",
-  "completed_sales_count": 0,
+  "approved_new_products": [],
+  "retired_product_count": 4,
+  "external_cleanup_verified": false,
+  "sales_channels_configured": [],
+  "sales_enabled": false,
+  "payment_activation_authorized": false,
   "seller_legal_identity_confirmed": false,
   "seller_tax_status_confirmed": false,
-  "first_offer": {
-    "id": "client-proposal-kit-v1",
-    "status": "saved_private_payments_pending",
-    "working_title": "Solicitud Clara",
-    "test_price_eur": 19,
-    "currency": "EUR",
-    "billing": "one_time",
-    "price_saved_in_store": true,
-    "price_validated": false,
-    "payhip": {
-      "product_id": "YFXl3",
-      "product_url": "https://payhip.com/b/YFXl3",
-      "visibility": "Invisible",
-      "public_purchase_available": false
-    },
-    "uploaded_assets": {
-      "buyer_zip": true,
-      "buyer_zip_approx_size_kb": 87,
-      "cover": true,
-      "sample_pdf": true,
-      "sample_pdf_pages": 2
-    },
-    "delivery_verification": {
-      "status": "not_tested",
-      "method": null,
-      "checked_at_utc": null,
-      "download_ok": null,
-      "receipt_ok": null
-    },
-    "post_payment_delivery_test_performed": false,
-    "public_paid_asset_path": null,
-    "release_gate": "blocked_pending_payment_delivery_and_seller_checks"
-  },
-  "ios_status": "later_stage",
-  "operating_mode": "on_demand",
-  "scheduled_work_enabled": false,
+  "revenue_confirmed_eur": 0,
+  "completed_sales_count": 0,
   "revenue_goal_eur": 1000,
-  "revenue_goal_status": "not_reached",
-  "paid_advertising_spend_cap_eur": null
+  "paid_advertising_spend_cap_eur": 0
 }
