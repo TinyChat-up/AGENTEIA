@@ -67,7 +67,7 @@ Original: papel, bolígrafo y rótulos generados por código; trazos manuscritos
 No publicado. Pendiente de revisión de ChatGPT y programación en Metricool.
 ## Revisión editorial
 
-Revisado por Claude sobre el MP4 final: hoja de contactos (16 instantes), fotogramas de 10,4 s, 17,5 s y 24,8 s a resolución completa, ampliaciones de la punta en 8 instantes y secuencias de los dos pasos de hoja (uno de cada dos fotogramas). El fotograma 0 se revisó a resolución completa en el render anterior; su contenido no cambió después.
+Revisado por Claude sobre el MP4 final: hoja de contactos (16 instantes), fotogramas de 0 s, 10,4 s, 17,5 s y 24,8 s a resolución completa, ampliaciones de la punta en 8 instantes y secuencias de los dos pasos de hoja (uno de cada dos fotogramas).
 
 **Estilo.** El JSON pedía `quiz_reel` en verde, pero `BLUE_NOTEBOOK_STYLE.md` es posterior y designa este encargo como piloto del «Cuaderno azul», sin permitir el estilo anterior como sustituto. Se ha seguido esa decisión: plantilla nueva `blue_notebook` y campo `template` actualizado en la ficha de `queue/`. El guion del JSON no se ha tocado.
 
@@ -101,6 +101,6 @@ Revisado por Claude sobre el MP4 final: hoja de contactos (16 instantes), fotogr
 
 **Limitaciones**
 
-- El audio se ha generado y medido (media −33,6 dB en el render previo, con la misma pista de base), pero no se ha escuchado. La reproducción se ha comprobado por decodificación completa y fotogramas, no en un móvil.
+- El audio se ha generado y medido (media −33,7 dB, pico −6,5 dB), pero no se ha escuchado. La reproducción se ha comprobado por decodificación completa y fotogramas, no en un móvil.
 - La escritura va a ritmo de cámara rápida, sobre todo en la pregunta y en el cierre. Si se quiere más calma, habría que recortar texto.
 - El boli tapa parte de la hoja durante unas décimas cuando repasa el rectángulo.
