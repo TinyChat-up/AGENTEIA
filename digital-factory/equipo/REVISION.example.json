@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "product_id": "REEMPLAZAR",
+  "project": "digital-factory",
+  "kind": "educativo",
+  "plan": {
+    "path": "plan.md",
+    "sha256": "PENDIENTE",
+    "author": ""
+  },
+  "artifact": {
+    "path": "artifact.md",
+    "sha256": "PENDIENTE",
+    "author": ""
+  },
+  "reviews": [],
+  "release": {
+    "mode": "free",
+    "checks": {
+      "rights": {
+        "ok": false,
+        "evidence": []
+      },
+      "privacy": {
+        "ok": false,
+        "evidence": []
+      },
+      "public_link": {
+        "ok": false,
+        "evidence": []
+      },
+      "copy_matches": {
+        "ok": false,
+        "evidence": []
+      },
+      "budget_zero": {
+        "ok": false,
+        "evidence": []
+      },
+      "seller_ready": {
+        "ok": false,
+        "evidence": []
+      },
+      "processor_connected": {
+        "ok": false,
+        "evidence": []
+      },
+      "delivery_verified": {
+        "ok": false,
+        "evidence": []
+      }
+    }
+  }
+}
