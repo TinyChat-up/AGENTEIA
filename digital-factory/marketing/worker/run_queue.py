@@ -102,6 +102,7 @@ def produce(jid):
         reel = mod.build(path, mp4)
         dur = reel.P["duration"]
         times = [0.0] + [round((sc["start"] + sc["end"]) / 2 + 0.6, 2) for sc in reel.P["scenes"]] + [round(dur - 0.2, 2)]
+        times = getattr(reel, "review_times", times)  # una plantilla puede fijar sus instantes de revisión
         q = rk.qa(mp4, dur, frames_dir, times)
         sheet = frames_dir / "contact_sheet.jpg"
         rk.contact_sheet([Path(f) for f in q["frames"]], sheet, cols=min(4, len(q["frames"])))
@@ -109,6 +110,7 @@ def produce(jid):
         checks = dict(q["checks"])
         checks["math_verified"] = not math_issues
         checks["answer_matches_choice"] = True  # parse_job lanza error si no coincide
+        checks.update(getattr(reel, "extra_checks", {}))
         rel = lambda p: str(Path(p).resolve().relative_to(MKT.parent.parent))  # noqa: E731
         result.update({
             "video_path": rel(mp4),
@@ -124,6 +126,7 @@ def produce(jid):
             "rights": "Original: formas vectoriales y texto generados por código; tipografía Inter (SIL OFL); audio sintetizado. Sin material de terceros.",
             "publication": "No publicado. Pendiente de revisión de ChatGPT y programación en Metricool.",
         })
+        result.update(getattr(reel, "meta", {}))  # derechos, audio y procedencia propios de la plantilla
         failed = [k for k, v in checks.items() if not v]
         result["status"] = "ready_for_review" if not failed else "needs_fix"
         if failed:
