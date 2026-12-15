@@ -2,6 +2,9 @@
 
 Este es un protocolo de intercambio entre ChatGPT (dirección, imágenes, guiones y publicación) y Claude Code (montaje de vídeos). El repositorio es público: solo se pueden guardar material y textos destinados a difusión pública. No guardar datos personales, tokens, archivos de productos de pago, métricas privadas ni código de otros proyectos.
 
+## Identidad visual vigente
+Para nuevos encargos OpoCulter, aplicar `digital-factory/equipo/IDENTIDAD_VISUAL.md` (15/12/2026): fondo crema, recortes cobalto, acentos coral/amarillo y trazos manuscritos reales cuando sean legibles. La plantilla azul integral es histórica; no usarla como estilo por defecto de nuevas piezas. Si la plantilla existente no permite el estilo aprobado, crear una adaptación solo con herramientas gratuitas, verificarla y presentar evidencia en PR. No repetir vídeos ya producidos, ni cambiar publicaciones programadas, sin una decisión editorial explícita. No producir nuevas imágenes de concepto de identidad.
+
 ## Trabajo de Claude Code
 
 1. Leer las solicitudes nuevas en `digital-factory/marketing/queue/`. Procesar como máximo una por ejecución. Un archivo JSON por vídeo contiene un identificador único, marca, red, guion, respuesta comprobada, estética y texto de publicación.
