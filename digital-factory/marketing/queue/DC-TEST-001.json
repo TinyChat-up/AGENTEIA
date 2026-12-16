@@ -1,0 +1,103 @@
+{
+  "id": "DC-TEST-001",
+  "brand": "Didáctica Canalla",
+  "network": "instagram",
+  "status": "queued",
+  "priority": "manual_flow_test",
+  "titulo": "Laboratorio de pruebas",
+  "title": "Laboratorio de pruebas",
+  "curso": "3.º de Primaria",
+  "materia": "Lengua · Comprensión lectora literal",
+  "url_recurso": "https://didacticacanalla0.vercel.app/recursos/laboratorio-de-pruebas/",
+  "problema": "El alumnado puede acertar una pregunta por azar o por descarte sin localizar la información explícita que la justifica.",
+  "gancho": "Profe de Primaria, ¿comprenden o adivinan?",
+  "gancho_primeros_2_segundos": "Profe de Primaria",
+  "frase_compartible": "Acertar no es lo mismo que comprender.",
+  "dilema_final": "¿Darías por correcta una respuesta si el alumno no sabe justificarla?",
+  "autorizado_para_publicacion": false,
+  "source": {
+    "resource": "Laboratorio de pruebas",
+    "url": "https://didacticacanalla0.vercel.app/recursos/laboratorio-de-pruebas/",
+    "activity_url": "https://didacticacanalla0.vercel.app/juegos/laboratorio-de-pruebas.html",
+    "site_commit": "1e557d4e47a0d97b4cad6df6f1e8c0af84873a42",
+    "availability": "Despliegue de producción READY; ficha, actividad y portada abiertas con respuesta HTTP 200 mediante el conector Vercel. El HTML no exige registro, pero el acceso anónimo desde una sesión sin autenticación Vercel no pudo comprobarse por limitaciones de red de ChatGPT. Pendiente de comprobación pública antes de autorizar la publicación. No utilizar enlaces temporales de acceso autenticado."
+  },
+  "template": "reading_evidence_reel",
+  "template_instruction": "La plantilla nueva puede requerir adaptación de reelkit en una rama dedicada. No reutilizar la plantilla matemática ni sus afirmaciones. Este es un encargo explícito de prueba manual; producir este ID mediante run_queue.py produce DC-TEST-001 cuando se ejecute Claude, sin modificar otras colas ni rutinas.",
+  "duration_seconds": 25,
+  "format": "MP4 H.264, AAC, 1080x1920, 30 fps",
+  "design": {
+    "background": "papel crema #F8F6EE",
+    "foreground": "cobalto #2447C6 y ultramar #193590",
+    "accents": [
+      "#FF806D",
+      "#FFE18A",
+      "#AFC9FF"
+    ],
+    "visuals": "Viñeta friki editorial original, criatura geométrica azul del laboratorio, recortes de papel, tinta viva, lupa y subrayados animados de evidencia. Usar captura real de la actividad si se puede obtener legítimamente; en caso contrario, recreación fiel identificada como ilustración. Sin franquicias ni niños reales.",
+    "motion": "Cortes cada 2–4 segundos, zooms suaves, animación de subrayado y revelación de prueba. Texto móvil grande, márgenes seguros, evitar destellos y decoración excesiva."
+  },
+  "scenes": [
+    {
+      "seconds": "0-2",
+      "text": "Profe de Primaria",
+      "visual": "Aparece una viñeta con lupa y signo de interrogación; mostrar y pronunciar la frase completa antes del segundo 2."
+    },
+    {
+      "seconds": "2-5",
+      "text": "¿Comprenden o adivinan?",
+      "visual": "Dos opciones aparecen con bocadillos."
+    },
+    {
+      "seconds": "5-10",
+      "text": "¿Dónde están los pinceles?",
+      "visual": "Ejemplo real: caja naranja, caja azul, debajo de la mesa. Mostrar el expediente y resaltar la opción correcta: caja azul."
+    },
+    {
+      "seconds": "10-15",
+      "text": "Encuentra la prueba",
+      "visual": "Subrayar literalmente: «La caja azul guarda los pinceles.» Mostrar que la segunda fase exige la evidencia correcta."
+    },
+    {
+      "seconds": "15-19",
+      "text": "Acertar no es lo mismo que comprender.",
+      "visual": "La criatura geométrica señala el texto y la respuesta correcta."
+    },
+    {
+      "seconds": "19-22",
+      "text": "Laboratorio de pruebas · 6 misiones · 3.º",
+      "visual": "Mostrar actividad y opción de impresión; CTA al recurso gratuito tras comprobación pública."
+    },
+    {
+      "seconds": "22-25",
+      "text": "¿Aceptarías una respuesta sin justificar?",
+      "visual": "Dilema final. Marca Didáctica Canalla, CTA a recurso si se confirma acceso público."
+    }
+  ],
+  "voiceover": {
+    "provider": "ElevenLabs",
+    "required_for_voiced_version": true,
+    "language": "es-ES",
+    "voice": "Voz de marca ya aprobada, natural y clara, español de España. Si no está fijada, proponer voz de catálogo y voice_id; no clonar ni elegir una voz con coste adicional.",
+    "script": "Profe de Primaria, ¿comprenden o adivinan? ¿Dónde están los pinceles? En la caja azul. Pero ahora, que encuentren la frase que lo demuestra. Acertar no es lo mismo que comprender. Seis misiones gratuitas en Laboratorio de pruebas. ¿Aceptarías una respuesta sin justificar?",
+    "delivery": "Comprobar duración y que 'Profe de Primaria' se oye antes del segundo 2. Subtítulos sincronizados; mantener inteligibilidad, ajustar pausas y planos si es necesario.",
+    "budget": "0 euros adicionales. Generar solo si ElevenLabs está autorizado, la voz y el plan permiten promoción comercial y hay créditos incluidos sin cargo ni recarga. Si no, registrar blocked_voice y conservar borrador no publicable.",
+    "evidence": "Identificar voice_id/modelo y confirmar licencia, archivo audible y sincronización; sin tokens, credenciales ni datos privados."
+  },
+  "answer": {
+    "question": "¿Dónde están los pinceles?",
+    "correct": "En la caja azul.",
+    "evidence": "La caja azul guarda los pinceles."
+  },
+  "caption": "Profe de Primaria: acertar no es lo mismo que comprender. En Laboratorio de pruebas, el alumnado de 3.º responde y busca la frase exacta que lo demuestra. Seis misiones breves para pizarra digital o impresión. ¿Darías por correcta una respuesta si no puede justificarla? #DidacticaCanalla #ComprensionLectora #EducacionPrimaria",
+  "cta": "Recurso gratuito en Didáctica Canalla; comprobar acceso anónimo y ubicación real del enlace antes de publicar.",
+  "rights": "Gráficos originales, tipografía con licencia y audio propio/autorizado. No marcas ajenas, menores, stock ni datos privados.",
+  "review": "Claude entrega MP4, JPG, SRT, ficha JSON, informe de calidad y fotogramas bajo digital-factory/marketing/results/ en PR dedicado sin fusionar. Validar duración, reproducción, audio, resolución, texto y correspondencia con el recurso. ChatGPT revisa el artefacto exacto, comprueba acceso anónimo y decide si cambia autorizado_para_publicacion a true en el encargo de main. Claude y Muse no pueden alterar esta marca. Muse no debe publicar salvo true explícito de ChatGPT; ni ready_for_review ni entrega de un PR equivalen a autorización.",
+  "publication_gate": {
+    "owner": "ChatGPT",
+    "required": "autorizado_para_publicacion === true",
+    "anonymous_access_verified": false,
+    "video_reviewed": false,
+    "publish": false
+  }
+}
