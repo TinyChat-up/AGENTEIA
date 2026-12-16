@@ -481,7 +481,7 @@ STEPS = [
 
 
 class MissionReel:
-    def __init__(self, job):
+    def __init__(self, job, voice=None):
         self.job = job
         dur = float(job.get("duration_seconds", 23))
         starts = []
@@ -503,9 +503,69 @@ class MissionReel:
         self.hand = Hand()
         self.show_subs = True
         self._prepare()
-        self.review_times = [0.0, 0.5, 1.4, 2.6, 3.4, 5.0, 6.6, 7.6, 9.6, 11.6, 13.6, 15.6, 17.6, 19.8, 21.6, 22.8]
+        self.sub_words = None
+        self.voice = None
+        self.end_title_t = 1.6
+        if voice:
+            self._apply_voice(voice)
+        self.review_times = self._review_times()
         self.extra_checks = {}
         self.meta = {}
+
+    # ------------------------------------------------------------ voz
+    def _apply_voice(self, voice, tempo=1.05, lead=0.05, tail=0.4, pre=0.15):
+        """Recoloca la locución por frases y ajusta escenas y subtítulos a su ritmo.
+        voice = {"audio": ruta, "words": [[texto, inicio, fin], ...]} con tiempos de la toma original."""
+        words = voice["words"]
+        phrases, cur = [], []
+        for w_ in words:
+            cur.append(w_)
+            if w_[0].rstrip("»").endswith((".", "?", "!")):
+                phrases.append(cur)
+                cur = []
+        if cur:
+            phrases.append(cur)
+        if len(phrases) != len(self.subs):
+            raise ValueError(f"La locución tiene {len(phrases)} frases y el guion {len(self.subs)}")
+        for ph, (_, _, text) in zip(phrases, self.subs):
+            if [w_[0] for w_ in ph] != text.split():
+                raise ValueError(f"La locución no coincide con el guion: {' '.join(w_[0] for w_ in ph)!r}")
+        dur = self.P["duration"]
+        lens = [(ph[-1][2] - ph[0][1]) / tempo for ph in phrases]
+        gap = (dur - lead - tail - sum(lens)) / (len(phrases) - 1)
+        if gap < 0.2:
+            raise ValueError("La locución no cabe en la duración del encargo")
+        # frase -> escena que abre (las dos últimas frases comparten el cierre)
+        opens = {0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5}
+        t, starts, segs, subs, sw = lead, [0.0] * 6, [], [], []
+        for i, ph in enumerate(phrases):
+            if i in opens and i:
+                starts[opens[i]] = round(t - pre, 3)
+            a0 = ph[0][1]
+            segs.append((max(0.0, a0 - 0.03), ph[-1][2] + 0.08, t - 0.03 / tempo))
+            ws = [(w_[0], t + (w_[1] - a0) / tempo, t + (w_[2] - a0) / tempo) for w_ in ph]
+            end = t + lens[i]
+            subs.append((t - 0.08 if i else 0.0, end + min(0.35, gap - 0.05), self.subs[i][2]))
+            sw.append(ws)
+            if i == 6:
+                self.end_title_t = t - starts[5] - 0.1
+            t = end + gap
+        self.S = starts
+        self.bounds = [(a, b) for a, b in zip(starts, starts[1:] + [dur])]
+        self.P["scenes"] = [{"start": a, "end": b} for a, b in self.bounds]
+        self.subs, self.sub_words = subs, sw
+        self.voice = {"audio": voice["audio"], "segments": segs, "tempo": tempo}
+
+    def _review_times(self):
+        out = [0.0, 0.5, 1.4]
+        for a, b in self.bounds:
+            out += [round(a + (b - a) * 0.35, 2), round(a + (b - a) * 0.85, 2)]
+        out.append(round(self.P["duration"] - 0.2, 2))
+        return sorted(set(x for x in out if 0 <= x < self.P["duration"]))[:16]
+
+    def step_scale(self, i):
+        a, b = self.bounds[i]
+        return 4.0 / (b - a)
 
     # ------------------------------------------------------------ preparación
     def _prepare(self):
@@ -607,7 +667,7 @@ class MissionReel:
 
     # ------------------------------------------------------------ subtítulos
     def subtitle(self, ctx, t):
-        for a, b, text in self.subs:
+        for n, (a, b, text) in enumerate(self.subs):
             if a <= t < b:
                 ap = 1.0 if a <= 0 else ease_out_cubic(prog(t, a, 0.18))
                 lines = wrap(ctx, SUB_FACE, SUB_SIZE, text, 820)
@@ -619,8 +679,21 @@ class MissionReel:
                 rk.round_rect(ctx, x0, y0, bw, bh, 22)
                 ctx.set_source_rgba(*C["ultra"], 0.95 * ap)
                 ctx.fill()
+                ws = self.sub_words[n] if self.sub_words else None
+                wi = 0
+                space = rk.text_width(ctx, SUB_FACE, SUB_SIZE, " ")
                 for k, ln in enumerate(lines):
-                    text_at(ctx, ln, W / 2, y0 + 22 + lh * k + SUB_SIZE * 0.92, SUB_FACE, SUB_SIZE, C["white"], "center", ap)
+                    base = y0 + 22 + lh * k + SUB_SIZE * 0.92
+                    if not ws:
+                        text_at(ctx, ln, W / 2, base, SUB_FACE, SUB_SIZE, C["white"], "center", ap)
+                        continue
+                    x = W / 2 - rk.text_width(ctx, SUB_FACE, SUB_SIZE, ln) / 2
+                    for tok in ln.split():
+                        _, w0, w1 = ws[wi]
+                        nxt = ws[wi + 1][1] if wi + 1 < len(ws) else w1 + 0.3
+                        col = C["yellow"] if w0 <= t < max(w1, nxt) else C["white"]
+                        x += text_at(ctx, tok, x, base, SUB_FACE, SUB_SIZE, col, alpha=ap) + space
+                        wi += 1
                 return
 
     # ------------------------------------------------------------ escena 0: gancho
@@ -794,10 +867,11 @@ class MissionReel:
         text_at(ctx, "Ilustración de uso", x0 + 26, y0 + 46, rk.FONT_SEMI, 28, C["muted"], alpha=vp)
         ctx.rectangle(x0 + 5, y0 + 5, w - 10, h - 10)
         ctx.clip()
-        getattr(self, f"panel_{k}")(ctx, tl, x0, y0, w, h)
+        ts = tl * self.step_scale(i)
+        getattr(self, f"panel_{k}")(ctx, ts, x0, y0, w, h)
         ctx.restore()
         # visto bueno manuscrito (fuera del recorte, sobre el borde)
-        cp = prog(tl, 2.7, 0.55)
+        cp = prog(ts, 2.7, 0.55)
         draw_strokes(ctx, self.place(self.ink_check, 700, 1040, 1.0), cp, 12, C["coral"])
 
     def panel_0(self, ctx, tl, x0, y0, w, h):
@@ -861,7 +935,7 @@ class MissionReel:
         text_at(ctx, "Avanza cuando", 425, 470, rk.FONT_BOLD, 46, C["ultra"], alpha=q)
         text_at(ctx, "el grupo esté listo.", 425, 528, rk.FONT_BOLD, 46, C["ultra"], alpha=q)
         # título de cierre
-        tp = prog(tl, 1.6, 0.55)
+        tp = prog(tl, self.end_title_t, 0.55)
         if tp > 0:
             s = 0.85 + 0.15 * ease_out_back(tp)
             ctx.save()
@@ -876,7 +950,7 @@ class MissionReel:
             text_at(ctx, "cambio", 140, 865, rk.FONT_BLACK, 112, C["white"], alpha=min(1, tp * 2))
             text_at(ctx, "de clase", 140, 970, rk.FONT_BLACK, 112, C["white"], alpha=min(1, tp * 2))
             ctx.restore()
-        bp = ease_out_cubic(prog(tl, 2.1, 0.45))
+        bp = ease_out_cubic(prog(tl, self.end_title_t + 0.5, 0.45))
         if bp > 0:
             torn_rect(ctx, 140, 1050, 520, 86, 55, 6)
             ctx.set_source_rgba(*C["coral"], bp)
@@ -886,7 +960,7 @@ class MissionReel:
         # Plico celebra
         ap = ease_out_back(prog(tl, 0.4, 0.5))
         if ap > 0:
-            hop = abs(math.sin(tl * 5)) * 20 if tl > 2.2 else 0
+            hop = abs(math.sin(tl * 5)) * 20 if tl > self.end_title_t + 0.6 else 0
             draw_plico(ctx, 830, 1250 - hop, 0.8 * ap, tl, look=(-0.6, -0.4), arm=(-2.4, -1))
 
     # ------------------------------------------------------------ audio (sin voz)
@@ -901,11 +975,47 @@ class MissionReel:
         for b in self.S[1:]:
             add(b - 0.3, rk.sfx_whoosh(0.5, seed=int(b)), 0.5)
         for k in range(3):
-            add(3.35 + 0.35 * k, rk.sfx_pop(600 + 60 * k), 0.6)
-        for s in (7, 11, 15):
-            add(s + 2.75, rk.sfx_chime((659.25, 987.77)), 0.5)
-        add(21.6, rk.sfx_chime((523.25, 659.25, 783.99)), 0.6)
-        rk.mix_to_wav(ev, self.P["duration"], path)
+            add(self.S[1] + 0.35 + 0.35 * k, rk.sfx_pop(600 + 60 * k), 0.6)
+        for i in (2, 3, 4):
+            add(self.S[i] + 2.75 / self.step_scale(i), rk.sfx_chime((659.25, 987.77)), 0.5)
+        add(self.S[5] + self.end_title_t, rk.sfx_chime((523.25, 659.25, 783.99)), 0.6)
+        if not self.voice:
+            rk.mix_to_wav(ev, self.P["duration"], path)
+            return
+        # locución: frases recolocadas, efectos por debajo (≈ -14 dB respecto a la voz)
+        import subprocess
+        import wave
+        sr, n = rk.SR, int(rk.SR * self.P["duration"])
+        tempo = self.voice["tempo"]
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(self.voice["audio"]), "-af", f"atempo={tempo}",
+                              "-ar", str(sr), "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        src = np.frombuffer(raw, np.float32).astype(np.float64)
+        vo = np.zeros(n)
+        for a, b, at in self.voice["segments"]:
+            i0, i1 = int(a / tempo * sr), min(len(src), int(b / tempo * sr))
+            seg = src[i0:i1].copy()
+            f = min(len(seg) // 2, int(0.012 * sr))
+            if f:
+                seg[:f] *= np.linspace(0, 1, f)
+                seg[-f:] *= np.linspace(1, 0, f)
+            j = int(at * sr)
+            m = min(n - j, len(seg))
+            vo[j:j + m] += seg[:m]
+        fx = np.zeros(n)
+        for at, smp in ev:
+            j = int(at * sr)
+            m = min(n - j, len(smp))
+            if m > 0:
+                fx[j:j + m] += smp[:m]
+        vo *= 0.89 / (np.max(np.abs(vo)) or 1)
+        fx *= 0.18 / (np.max(np.abs(fx)) or 1)
+        mix = np.clip(vo + fx, -0.98, 0.98)
+        pcm = (mix * 32767).astype(np.int16)
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(2)
+            w.setsampwidth(2)
+            w.setframerate(sr)
+            w.writeframes(np.column_stack([pcm, pcm]).ravel().tobytes())
 
     # ------------------------------------------------------------ SRT
     def write_srt(self, path):
@@ -939,9 +1049,23 @@ def check_math(job, P):  # interfaz de run_queue: no hay cálculos en este guion
     return []
 
 
+def load_voice(job):
+    """Locución aprobada en results/ID/voice/voice.json ({"audio": archivo, "words": [[texto, ini, fin], ...]}),
+    o la carpeta indicada en DF_VOICE_DIR. Sin ella, el montaje es mudo con subtítulos."""
+    import os
+    d = os.environ.get("DF_VOICE_DIR")
+    d = Path(d) if d else Path(__file__).resolve().parents[2] / "results" / job["id"] / "voice"
+    f = d / "voice.json"
+    if not f.exists():
+        return None
+    v = json.loads(f.read_text("utf-8"))
+    v["audio"] = str(d / v["audio"])
+    return v
+
+
 def build(job_path, out_mp4):
     job = json.loads(Path(job_path).read_text("utf-8"))
-    reel = MissionReel(job)
+    reel = MissionReel(job, load_voice(job))
     out_mp4 = Path(out_mp4)
     with tempfile.TemporaryDirectory() as td:
         wav = Path(td) / "audio.wav"
