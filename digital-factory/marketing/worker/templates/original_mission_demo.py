@@ -1027,7 +1027,8 @@ class MissionReel:
             out += [str(n), f"{ts(a)} --> {ts(b)}", text, ""]
         Path(path).write_text("\n".join(out), "utf-8")
 
-    def write_cover(self, jpg, t=6.6):
+    def write_cover(self, jpg, t=None):
+        t = self.S[2] - 0.38 if t is None else t  # tablero completo, antes del paneo
         surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
         ctx = cairo.Context(surf)
         self.show_subs = False

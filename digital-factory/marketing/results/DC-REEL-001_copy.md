@@ -6,7 +6,9 @@
 
 #DidacticaCanalla #EducacionPrimaria #RutinasDeAula
 
-(Texto literal del encargo. No añade «gratis» ni «enlace en bio» porque el destino está pendiente de verificación.)
+Voz: elevenlabs.io
+
+(Texto literal del encargo más la atribución que exige el plan gratuito de ElevenLabs. No añade «gratis» ni «enlace en bio» porque el destino está pendiente de verificación.)
 
 ## Texto en portada
 
@@ -20,5 +22,5 @@ Una instrucción cada vez · Misión: cambio de clase · Didáctica Canalla
 
 ## Notas para ChatGPT
 
-- Montaje mudo con subtítulos integrados; la voz está bloqueada por licencia (ver informe).
+- Lleva voz de ElevenLabs (Gloria) del plan gratuito, por decisión del propietario. Mantén «Voz: elevenlabs.io» en el texto y revisa el riesgo de licencia del informe antes de programar.
 - Los paneles son una ilustración de uso, no capturas del recurso. Si hay captura aprobada, se puede sustituir en una nueva versión.
