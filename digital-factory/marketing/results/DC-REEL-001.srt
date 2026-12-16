@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:02,950
+¿Repites tres veces «guardad y sacad el libro»?
+
+2
+00:00:03,050 --> 00:00:06,950
+Prueba una instrucción cada vez.
+
+3
+00:00:07,050 --> 00:00:10,950
+Guarda lo que has utilizado.
+
+4
+00:00:11,050 --> 00:00:14,950
+Prepara lo que necesitas.
+
+5
+00:00:15,050 --> 00:00:18,950
+Mira la señal del docente cuando estés preparado.
+
+6
+00:00:19,050 --> 00:00:20,950
+Tú decides cuándo avanzar.
+
+7
+00:00:21,050 --> 00:00:22,950
+Descubre Misión: cambio de clase, de Didáctica Canalla.
