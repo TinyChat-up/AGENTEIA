@@ -2,7 +2,7 @@
   "id": "DC-TEST-001",
   "brand": "Didáctica Canalla",
   "network": "instagram",
-  "status": "queued",
+  "status": "paused",
   "priority": "manual_flow_test",
   "titulo": "Laboratorio de pruebas",
   "title": "Laboratorio de pruebas",
@@ -99,5 +99,10 @@
     "anonymous_access_verified": false,
     "video_reviewed": false,
     "publish": false
+  },
+  "rechazo_editorial": {
+    "estado": "RECHAZADO",
+    "fecha": "2026-12-16",
+    "motivo": "El propietario rechaza la calidad del recurso. No producir, programar ni publicar este reel; no reutilizar el material sin una nueva aprobación pedagógica y editorial independiente."
   }
 }
