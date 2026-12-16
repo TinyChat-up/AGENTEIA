@@ -1,0 +1,60 @@
+{
+  "id": "DC-REEL-001",
+  "brand": "Didáctica Canalla",
+  "network": "tiktok",
+  "status": "queued",
+  "template": "original_mission_demo",
+  "duration_seconds": 23,
+  "format": "1080x1920 30fps",
+  "source": {
+    "resource": "Misión: cambio de clase",
+    "public_url_candidate": "https://didactica-canalla.vercel.app/recursos/mision-cambio-de-clase/",
+    "availability": "Recurso existente en catálogo; URL pública pendiente de prueba de acceso por ChatGPT. No afirmar descarga o enlace en bio hasta verificar."
+  },
+  "design": {
+    "background": "papel crema mate #F8F6EE",
+    "foreground": "cobalto #2447C6 y ultramar #193590",
+    "accents": [
+      "#FF806D",
+      "#FFE18A",
+      "#AFC9FF"
+    ],
+    "visuals": "Original friki editorial: criatura geométrica azul Plico, recortes de papel, viñetas con zoom suave, marcas manuscritas y tres paneles de misión. Recrear solo la lógica de la interfaz descrita con vectores propios; si no hay captura aprobada, marcar los paneles como ilustración de uso y no como captura real. Sin franquicias, stock, fotos de niños, ni logotipo inventado.",
+    "motion": "Tinta viva y viñeta, cortes claros, sin flashes rápidos. Texto grande en zona segura; no mostrar penalización o cuenta atrás obligatoria."
+  },
+  "scenes": [
+    {
+      "seconds": "0-3",
+      "text": "¿Repites tres veces «guardad y sacad el libro»?",
+      "visual": "Lápices y cuadernos desordenados como iconos, bocadillo ilustrado."
+    },
+    {
+      "seconds": "3-7",
+      "text": "Una instrucción cada vez.",
+      "visual": "Tres tarjetas de misión aparecen, sin atribuir eficacia demostrada."
+    },
+    {
+      "seconds": "7-11",
+      "text": "1. GUARDA",
+      "visual": "Guarda lo que has utilizado."
+    },
+    {
+      "seconds": "11-15",
+      "text": "2. PREPARA",
+      "visual": "Saca lo que necesitas para la siguiente actividad."
+    },
+    {
+      "seconds": "15-19",
+      "text": "3. MIRA",
+      "visual": "Mira la señal del docente cuando estés preparado."
+    },
+    {
+      "seconds": "19-23",
+      "text": "Misión: cambio de clase · Didáctica Canalla",
+      "visual": "Reloj opcional. Avanza cuando el grupo esté preparado. CTA: Descubre el recurso gratuito, sujeto a verificación de destino por ChatGPT."
+    }
+  ],
+  "caption": "¿Repites las mismas instrucciones al cambiar de actividad? Prueba una secuencia visual de tres pasos: guarda, prepara y mira. El reloj es opcional; el docente decide cuándo avanzar. Misión: cambio de clase, recurso de Didáctica Canalla para 1.º–2.º de Primaria. Sin competición ni registro. #DidacticaCanalla #EducacionPrimaria #RutinasDeAula",
+  "rights": "Vectores y animación originales, tipografía de licencia verificada o sistema, audio original opcional. No material de terceros ni datos de menores.",
+  "review": "Renderiza mediante código según CLAUDE_VIDEO_WORKER.md. Entrega MP4, hoja de contactos de todas las escenas, informe técnico, metadatos y PR dedicado sin fusionar. Comprueba legibilidad, duración, reproducción, audio si lo incluye y coincidencia con el recurso. No publiques. No uses servicios de pago. Si no se puede renderizar, registra bloqueo."
+}
