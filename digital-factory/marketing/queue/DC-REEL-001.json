@@ -56,5 +56,16 @@
   ],
   "caption": "¿Repites las mismas instrucciones al cambiar de actividad? Prueba una secuencia visual de tres pasos: guarda, prepara y mira. El reloj es opcional; el docente decide cuándo avanzar. Misión: cambio de clase, recurso de Didáctica Canalla para 1.º–2.º de Primaria. Sin competición ni registro. #DidacticaCanalla #EducacionPrimaria #RutinasDeAula",
   "rights": "Vectores y animación originales, tipografía de licencia verificada o sistema, audio original opcional. No material de terceros ni datos de menores.",
-  "review": "Renderiza mediante código según CLAUDE_VIDEO_WORKER.md. Entrega MP4, hoja de contactos de todas las escenas, informe técnico, metadatos y PR dedicado sin fusionar. Comprueba legibilidad, duración, reproducción, audio si lo incluye y coincidencia con el recurso. No publiques. No uses servicios de pago. Si no se puede renderizar, registra bloqueo."
+  "review": "Renderiza mediante código según CLAUDE_VIDEO_WORKER.md. Entrega MP4, hoja de contactos de todas las escenas, informe técnico, metadatos y PR dedicado sin fusionar. Comprueba legibilidad, duración, reproducción, audio si lo incluye y coincidencia con el recurso. No publiques. No uses servicios de pago. Si no se puede renderizar, registra bloqueo.",
+  "voiceover": {
+    "provider": "ElevenLabs",
+    "required_for_voiced_version": true,
+    "language": "es-ES",
+    "voice": "Usar la misma voz de marca ya aprobada si existe y está disponible. Si no está fijada, seleccionar una voz de catálogo natural en español de España, con derechos adecuados, y proponer su voice_id antes de generar; no clonar voces ni usar voces premium de coste adicional.",
+    "script": "¿Repites tres veces «guardad y sacad el libro»? Prueba una instrucción cada vez. Guarda lo que has utilizado. Prepara lo que necesitas. Mira la señal del docente cuando estés preparado. Tú decides cuándo avanzar. Descubre Misión: cambio de clase, de Didáctica Canalla.",
+    "delivery": "Locución natural, clara, con energía moderada; subtítulos sincronizados palabra por palabra o por frases cortas; ajustar pausas y duración de planos a la narración, sin acelerar hasta perder inteligibilidad.",
+    "budget": "Cero euros adicionales. Generar solo si el conector de ElevenLabs está autorizado en la rutina, la licencia de esa voz y el plan permiten promoción comercial, y hay créditos incluidos suficientes sin cargos ni recargas. Si no se puede comprobar, no generar audio ni activar pagos: marcar blocked_voice y conservar un montaje mudo subtitulado como borrador para revisión.",
+    "security": "OAuth o credencial protegida existente; nunca claves, tokens, datos privados de cuenta, archivos privados ni URLs de autenticación en GitHub. Solo incorporar al repo público audio final destinado a difusión y autorizado.",
+    "evidence": "Identificar voice_id y modelo en la ficha de resultados sin datos privados; declarar origen, licencia comprobada, duración, sincronía, reproducción y cualquier limitación. No afirmar que ElevenLabs se usó si no se obtuvo un archivo de audio válido."
+  }
 }
