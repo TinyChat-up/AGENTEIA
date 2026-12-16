@@ -4,3 +4,7 @@ En Claude Code, iniciar desde digital-factory/ para cargar .claude/agents de est
 
 ## Reinicio editorial — 15 de diciembre de 2026
 El catálogo anterior queda retirado. No desarrollar, restaurar, promover ni vender los productos descartados. El propietario y ChatGPT eligen y aprueban juntos cada nuevo encargo, su alcance y un primer boceto antes de producir. No iniciar nuevos productos ni campañas por iniciativa autónoma. Conservar marcas, agentes, herramientas y trabajo independiente de otros proyectos, incluida la aplicación OpoCulter. No activar ventas, pagos o gastos adicionales ni modificar automatizaciones ajenas. Consultar company/OPERACION.md y config/business.json para el estado vigente.
+
+
+## Control editorial reforzado — Didáctica Canalla (16/12/2026)
+Antes de cualquier material de Didáctica Canalla, lee y aplica `equipo/CALIDAD_DIDACTICA.md`. Identifica el manifiesto con `project: "didactica-canalla"` y un `product_id` que empiece por `DC-`. La investigación es obligatoria antes de diseñar. Ejecuta los gates G1–G3 y G4–G5 con evidencia real; aplica también el control reforzado integrado en `gate.mjs`. No crear ni publicar por cuota. Sin auditoría independiente real, no se autoriza producción definitiva ni distribución. DC-TEST-001 está rechazado por el propietario; no renderizar, publicar ni reutilizar sin nueva aprobación. No altera la pausa del negocio ni otras marcas.

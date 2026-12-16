@@ -1,0 +1,20 @@
+import {validateDidactica} from "./gate-didactica.mjs";
+const p="a".repeat(64), a="b".repeat(64), dims=["pedagogy","level_progression","mechanic","originality","teacher_utility","visual_design","accessibility","completeness"];
+function fixture(){const audit=rev=>({revision:rev,reviewer:"auditor-test",verdict:"PASS",independent_execution:true,walkthrough:"Synthetic complete teacher walkthrough",benchmark_comparison:"Synthetic comparison against real-reference fixture",critical_findings:[],scores:Object.fromEntries(dims.map(k=>[k,{score:5,evidence:"Synthetic test evidence only"}]))});return {project:"didactica-canalla",product_id:"DC-TEST-FIXTURE",kind:"educativo",plan:{sha256:p,author:"author-plan"},artifact:{sha256:a,author:"author-artifact"},reviews:[{gate:"G1",role:"investigacion",revision:p,reviewer:"research-test"},{gate:"G3",role:"auditoria",revision:p,reviewer:"auditor-test"},{gate:"G4",role:"auditoria",revision:a,reviewer:"auditor-test"}],didactica_quality:{research:{revision:p,reviewer:"research-test",benchmarks:[1,2,3].map(n=>({url:"https://example"+n+".org/resource",publisher:"Synthetic creator "+n,date:"2026-12-16",license:"Synthetic license",mechanic:"Synthetic mechanic",strength:"Synthetic strength",limitation:"Synthetic limitation",takeaway:"Synthetic takeaway",inspected:true})),curriculum:{url:"https://example.org/curriculum",course:"3rd grade fixture",objective:"Synthetic objective"},proposals:[{mechanic:"Synthetic idea A",tradeoff:"Synthetic tradeoff A"},{mechanic:"Synthetic idea B",tradeoff:"Synthetic tradeoff B"}],chosen:"Synthetic idea A",advantage:"Synthetic advantage",teacher_need:"Synthetic teacher need"},plan_audit:audit(p),artifact_audit:audit(a),artifact_checks:{revision:a,...Object.fromEntries(["all_content","teacher_walkthrough","visual_all_pages_or_states","solutions","accessibility","format_real","rights_privacy"].map(k=>[k,{ok:true,evidence:"Synthetic test evidence only"}]))}}}}
+const tests=[
+["complete plan",()=>validateDidactica(fixture(),"production").length===0],
+["complete release",()=>validateDidactica(fixture(),"distribution").length===0],
+["missing research",()=>{const m=fixture();delete m.didactica_quality.research;return validateDidactica(m,"production").length>0}],
+["same publisher",()=>{const m=fixture();m.didactica_quality.research.benchmarks[1].publisher=m.didactica_quality.research.benchmarks[0].publisher;return validateDidactica(m,"production").length>0}],
+["unopened source",()=>{const m=fixture();m.didactica_quality.research.benchmarks[2].inspected=false;return validateDidactica(m,"production").length>0}],
+["weak mechanics",()=>{const m=fixture();m.didactica_quality.plan_audit.scores.mechanic.score=3;return validateDidactica(m,"production").length>0}],
+["low overall score",()=>{const m=fixture();for(const d of dims)m.didactica_quality.plan_audit.scores[d].score=4;return validateDidactica(m,"production").length>0}],
+["self audit",()=>{const m=fixture();m.plan.author="auditor-test";return validateDidactica(m,"production").length>0}],
+["fake independent review",()=>{const m=fixture();m.didactica_quality.plan_audit.independent_execution=false;return validateDidactica(m,"production").length>0}],
+["critical issue",()=>{const m=fixture();m.didactica_quality.artifact_audit.critical_findings=["synthetic issue"];return validateDidactica(m,"distribution").length>0}],
+["stale artifact",()=>{const m=fixture();m.didactica_quality.artifact_checks.revision=p;return validateDidactica(m,"distribution").length>0}],
+["missing visual review",()=>{const m=fixture();delete m.didactica_quality.artifact_checks.visual_all_pages_or_states;return validateDidactica(m,"distribution").length>0}],
+["other project unchanged",()=>validateDidactica({project:"opoculter",product_id:"OPO-1"},"distribution").length===0],
+["generic project with DC id rejected",()=>{const m=fixture();m.project="digital-factory";return validateDidactica(m,"production").length>0}]
+];
+const results=tests.map(([name,fn])=>({name,pass:fn()}));console.log(JSON.stringify(results,null,2));if(results.some(x=>!x.pass))process.exitCode=1;

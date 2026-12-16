@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "product_id": "DC-REEMPLAZAR",
+  "project": "didactica-canalla",
+  "kind": "educativo",
+  "plan": {
+    "path": "plan.md",
+    "sha256": "PENDIENTE",
+    "author": ""
+  },
+  "artifact": {
+    "path": "artifact.md",
+    "sha256": "PENDIENTE",
+    "author": ""
+  },
+  "reviews": [],
+  "release": {
+    "mode": "free",
+    "checks": {
+      "rights": {
+        "ok": false,
+        "evidence": []
+      },
+      "privacy": {
+        "ok": false,
+        "evidence": []
+      },
+      "public_link": {
+        "ok": false,
+        "evidence": []
+      },
+      "copy_matches": {
+        "ok": false,
+        "evidence": []
+      },
+      "budget_zero": {
+        "ok": false,
+        "evidence": []
+      },
+      "seller_ready": {
+        "ok": false,
+        "evidence": []
+      },
+      "processor_connected": {
+        "ok": false,
+        "evidence": []
+      },
+      "delivery_verified": {
+        "ok": false,
+        "evidence": []
+      }
+    }
+  },
+  "didactica_quality": {
+    "research": {
+      "revision": "PENDIENTE",
+      "reviewer": "",
+      "benchmarks": [],
+      "curriculum": {
+        "url": "",
+        "course": "",
+        "objective": ""
+      },
+      "proposals": [],
+      "chosen": "",
+      "advantage": "",
+      "teacher_need": ""
+    },
+    "plan_audit": {
+      "revision": "PENDIENTE",
+      "reviewer": "",
+      "verdict": "BLOCKED",
+      "independent_execution": false,
+      "walkthrough": "",
+      "benchmark_comparison": "",
+      "critical_findings": [],
+      "scores": {
+        "pedagogy": {
+          "score": 0,
+          "evidence": ""
+        },
+        "level_progression": {
+          "score": 0,
+          "evidence": ""
+        },
+        "mechanic": {
+          "score": 0,
+          "evidence": ""
+        },
+        "originality": {
+          "score": 0,
+          "evidence": ""
+        },
+        "teacher_utility": {
+          "score": 0,
+          "evidence": ""
+        },
+        "visual_design": {
+          "score": 0,
+          "evidence": ""
+        },
+        "accessibility": {
+          "score": 0,
+          "evidence": ""
+        },
+        "completeness": {
+          "score": 0,
+          "evidence": ""
+        }
+      }
+    },
+    "artifact_audit": {
+      "revision": "PENDIENTE",
+      "reviewer": "",
+      "verdict": "BLOCKED",
+      "independent_execution": false,
+      "walkthrough": "",
+      "benchmark_comparison": "",
+      "critical_findings": [],
+      "scores": {
+        "pedagogy": {
+          "score": 0,
+          "evidence": ""
+        },
+        "level_progression": {
+          "score": 0,
+          "evidence": ""
+        },
+        "mechanic": {
+          "score": 0,
+          "evidence": ""
+        },
+        "originality": {
+          "score": 0,
+          "evidence": ""
+        },
+        "teacher_utility": {
+          "score": 0,
+          "evidence": ""
+        },
+        "visual_design": {
+          "score": 0,
+          "evidence": ""
+        },
+        "accessibility": {
+          "score": 0,
+          "evidence": ""
+        },
+        "completeness": {
+          "score": 0,
+          "evidence": ""
+        }
+      }
+    },
+    "artifact_checks": {
+      "revision": "PENDIENTE",
+      "all_content": {
+        "ok": false,
+        "evidence": ""
+      },
+      "teacher_walkthrough": {
+        "ok": false,
+        "evidence": ""
+      },
+      "visual_all_pages_or_states": {
+        "ok": false,
+        "evidence": ""
+      },
+      "solutions": {
+        "ok": false,
+        "evidence": ""
+      },
+      "accessibility": {
+        "ok": false,
+        "evidence": ""
+      },
+      "format_real": {
+        "ok": false,
+        "evidence": ""
+      },
+      "rights_privacy": {
+        "ok": false,
+        "evidence": ""
+      }
+    }
+  }
+}

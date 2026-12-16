@@ -1,3 +1,4 @@
+import {validateDidactica} from "./gate-didactica.mjs";
 export function validate(m,stage,actual) {
   const issues=[];
   const fail=(msg)=>issues.push(msg);
@@ -42,5 +43,6 @@ export function validate(m,stage,actual) {
       for(const name of names){const c=m.release.checks?.[name];if(!object(c)||c.ok!==true||!evidence(c.evidence))fail("Distribución: falta "+name);}
     }
   }
+  issues.push(...validateDidactica(m,stage));
   return issues;
 }

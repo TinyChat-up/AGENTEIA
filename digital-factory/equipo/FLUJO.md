@@ -25,3 +25,7 @@ node equipo/gate-cli.mjs ruta/revision.json distribution
 El proceso sale con código distinto de cero si faltan datos, informes o hashes, si hay REVISE/BLOCKED, si la revisión es obsoleta, si auditoria se atribuye al autor, o si no se acreditan derechos/privacidad/entrega. No automatiza publicaciones, cobros, permisos ni tareas. No es un control de seguridad externo: no acredita identidad real ni inspecciona por sí mismo Canva o las pruebas; la verificación humana/agentic sigue siendo obligatoria.
 ## Entrega al propietario
 Una ficha breve: problema, qué se creó, versión, tres controles previos y prueba final (PASS/REVISE/BLOCKED con evidencia), link verificable, distribución confirmada o pendiente, limitaciones, resultado y siguiente hipótesis. Nunca presentar un borrador o una revisión simulada como producto acabado.
+
+
+## Control editorial reforzado — Didáctica Canalla (16/12/2026)
+Antes de cualquier material de Didáctica Canalla, lee y aplica `equipo/CALIDAD_DIDACTICA.md`. Identifica el manifiesto con `project: "didactica-canalla"` y un `product_id` que empiece por `DC-`. La investigación es obligatoria antes de diseñar. Ejecuta los gates G1–G3 y G4–G5 con evidencia real; aplica también el control reforzado integrado en `gate.mjs`. No crear ni publicar por cuota. Sin auditoría independiente real, no se autoriza producción definitiva ni distribución. DC-TEST-001 está rechazado por el propietario; no renderizar, publicar ni reutilizar sin nueva aprobación. No altera la pausa del negocio ni otras marcas.
