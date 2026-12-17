@@ -10,6 +10,7 @@ Complemento técnico de [`../CLAUDE_VIDEO_WORKER.md`](../CLAUDE_VIDEO_WORKER.md)
 | `brands.json` | Paletas por marca: OpoCulter, Didáctica Canalla y una por defecto |
 | `templates/quiz_reel.py` | Plantilla de reto: gancho, pregunta con opciones, cuenta atrás, explicación con apoyo visual y respuesta con CTA. Verifica la aritmética del guion y que la opción correcta coincida con la respuesta |
 | `templates/blue_notebook.py` | Estilo obligatorio «Cuaderno azul» ([`../BLUE_NOTEBOOK_STYLE.md`](../BLUE_NOTEBOOK_STYLE.md)): papel azul, bolígrafo marfil y trazos revelados por distancia. El cuaderno, la letra (`Hand`) y el boli son reutilizables; el guion de escenas (`_write_script`) cubre de momento el perímetro de un rectángulo |
+| `templates/original_mission_demo.py` | Reel de rutina de aula de Didáctica Canalla: tira de papel crema con paneo y empuje de cámara, criatura Plico, tarjetas de misión, viñetas «Ilustración de uso», trazos manuscritos revelados, subtítulos integrados desde `voiceover.script`, SRT y portada |
 | `run_queue.py` | `status`, `next` y `produce ID`: detecta pendientes, renderiza, revisa y escribe `results/ID.json`, `ID.md`, `ID/` (fotogramas) y `LOG.csv` |
 
 Requisitos, todos gratuitos: Python 3, `pip install cairocffi numpy` y FFmpeg.
