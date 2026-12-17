@@ -1,0 +1,24 @@
+{
+  "id": "DC-REEL-20261217-1925",
+  "marca": "Didáctica Canalla",
+  "estado": "blocked",
+  "motivo": "Falta el encargo: digital-factory/marketing/queue/DC-REEL-20261217-1925.json no existe en main, en ninguna rama remota ni en ningún PR abierto (comprobado 2026-12-17 19:21 Madrid). Tampoco hay en el repositorio referencias de Muse ni una decisión editorial asociada a este ID. Según la orden de producción, sin encargo no se genera vídeo.",
+  "comprobaciones": {
+    "encargo_en_queue": false,
+    "referencias_muse": false,
+    "decision_editorial_en_repo": false,
+    "voz_elevenlabs": {
+      "voz": "Lucía s4NXWwstm4IwAI2dMQ6M (voz de marca elegida por Alejandro)",
+      "modelo": "eleven_v4",
+      "plan": "starter (licencia comercial), estado active",
+      "creditos_restantes": 29062,
+      "overage_usd": "0",
+      "ok": true
+    },
+    "mp4_generado": false,
+    "creditos_gastados": 0
+  },
+  "para_desbloquear": "Subir a main el JSON del encargo en queue/ (guion o idea, recurso a demostrar con su URL, decisión editorial y referencias) y relanzar la producción.",
+  "autorizado_para_publicacion": false,
+  "fecha": "2026-12-17T19:22:00+01:00"
+}
