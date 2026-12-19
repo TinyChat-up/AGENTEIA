@@ -1,0 +1,13 @@
+{
+  "id": "DC-REEL-MR-MATE-001",
+  "brand": "Didáctica Canalla",
+  "network": ["instagram_reels", "tiktok"],
+  "resource": "Mismo Reto · Tres apoyos (matemáticas, Primaria, muestra gratuita)",
+  "resource_url": "https://didacticacanalla0.vercel.app/recursos/mismo-reto/",
+  "resource_source": "TinyChat-up/DedacticaCanalla main 1e557d4, recursos/mismo-reto/index.html",
+  "origin": "Autorizado por Alejandro el 19/12/2026 (09:16 Madrid) en el hilo del proyecto: «Sí, producir Mismo Reto». Guion base: borrador editorial DC-REEL-20261217-1925 y Muse DC-MUSE-20261217-1919, adaptado a V3 (sin dilema A/B).",
+  "autorizado_para_render": true,
+  "autorizado_para_publicacion": false,
+  "voice": {"provider": "ElevenLabs", "voice_id": "s4NXWwstm4IwAI2dMQ6M", "name": "Lucía", "model": "eleven_v4"},
+  "duration_target_s": "25-32"
+}

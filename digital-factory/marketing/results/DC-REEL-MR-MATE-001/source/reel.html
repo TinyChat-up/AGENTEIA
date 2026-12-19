@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>DC-REEL-MR-MATE-001 · Mismo Reto</title>
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Caveat;src:url(fonts/Caveat.ttf)}
+:root{--paper:#f4ecd8;--cobalt:#1f3fb4;--ultra:#13237a;--coral:#ef5b45;--yellow:#ffc928;--sky:#9fc3ff;--ink:#14183a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
+#stage{position:absolute;inset:0;overflow:hidden;background:var(--paper);font-family:Inter,sans-serif;color:var(--ink)}
+#grain{position:absolute;inset:0;opacity:.35;mix-blend-mode:multiply;pointer-events:none;z-index:50}
+#cam{position:absolute;inset:0;transform-origin:540px 860px}
+.scene{position:absolute;inset:0;opacity:0}
+.abs{position:absolute}
+.anton{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.ink{filter:url(#boil)}
+/* subtitles */
+#subs{position:absolute;left:70px;right:70px;top:1395px;text-align:center;z-index:40}
+#subs span.box{display:inline-block;background:var(--ink);color:#fff;padding:14px 26px 18px;border-radius:14px;font:800 58px/1.15 Inter,sans-serif;letter-spacing:-.01em;box-shadow:6px 6px 0 var(--coral)}
+#subs b{font-weight:800}
+#subs b.on{color:var(--yellow)}
+.tag{background:var(--yellow);color:var(--ink);font:800 30px/1 Inter;padding:12px 18px;border-radius:8px;letter-spacing:.06em;text-transform:uppercase;border:3px solid var(--ink)}
+.shot{border-radius:26px;border:6px solid var(--ink);background:#fff;overflow:hidden;box-shadow:16px 16px 0 var(--cobalt)}
+.shot img{display:block;width:100%}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <filter id="boil"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+ <filter id="paperf"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .25  0 0 0 .55 0"/></filter>
+</svg>
+<div id="stage">
+<svg id="grain" width="1080" height="1920"><rect width="1080" height="1920" filter="url(#paperf)"/></svg>
+<div id="cam">
+
+<!-- S1: desk with three stacks -->
+<div class="scene" id="s1">
+  <div class="abs anton" id="s1title" style="left:70px;top:230px;width:940px;font-size:150px;color:var(--cobalt)">Profe de<br>Primaria</div>
+  <svg class="abs ink" style="left:0;top:560px" width="1080" height="820" viewBox="0 0 1080 820">
+    <!-- profe creature: tall rounded rectangle -->
+    <g id="profe" transform="translate(760 60)">
+      <rect x="0" y="40" width="210" height="330" rx="90" fill="#1f3fb4" stroke="#14183a" stroke-width="8"/>
+      <circle cx="70" cy="140" r="34" fill="#fff" stroke="#14183a" stroke-width="7"/><circle cx="145" cy="140" r="34" fill="#fff" stroke="#14183a" stroke-width="7"/>
+      <line x1="104" y1="140" x2="111" y2="140" stroke="#14183a" stroke-width="7"/>
+      <circle id="pe1" cx="76" cy="146" r="11" fill="#14183a"/><circle id="pe2" cx="151" cy="146" r="11" fill="#14183a"/>
+      <path id="pmouth" d="M80 220 q28 -18 56 0" fill="none" stroke="#14183a" stroke-width="8" stroke-linecap="round"/>
+      <path d="M40 292 q65 30 130 0 l-8 30 q-57 24 -114 0z" fill="#ef5b45" stroke="#14183a" stroke-width="6"/>
+      <path id="sweat" d="M200 80 q14 22 0 34 q-14 -12 0 -34z" fill="#9fc3ff" stroke="#14183a" stroke-width="5"/>
+    </g>
+    <!-- desk -->
+    <rect x="30" y="420" width="1020" height="40" rx="8" fill="#c98a4b" stroke="#14183a" stroke-width="8"/>
+    <rect x="90" y="460" width="34" height="300" fill="#c98a4b" stroke="#14183a" stroke-width="8"/>
+    <rect x="956" y="460" width="34" height="300" fill="#c98a4b" stroke="#14183a" stroke-width="8"/>
+    <!-- stacks -->
+    <g id="st0"><g transform="translate(90 250)"><rect x="8" y="16" width="190" height="150" fill="#fff" stroke="#14183a" stroke-width="6" transform="rotate(-4 100 90)"/><rect x="0" y="8" width="190" height="150" fill="#fff" stroke="#14183a" stroke-width="6" transform="rotate(3 100 90)"/><rect x="0" y="0" width="190" height="160" fill="#fff" stroke="#14183a" stroke-width="7"/><text x="95" y="62" text-anchor="middle" font-family="Anton" font-size="44" fill="#1f3fb4">FICHA A</text><line x1="26" y1="96" x2="164" y2="96" stroke="#14183a" stroke-width="5"/><line x1="26" y1="122" x2="130" y2="122" stroke="#14183a" stroke-width="5"/></g></g>
+    <g id="st1"><g transform="translate(320 230)"><rect x="6" y="14" width="190" height="170" fill="#fff" stroke="#14183a" stroke-width="6" transform="rotate(5 100 90)"/><rect x="0" y="0" width="190" height="180" fill="#fff" stroke="#14183a" stroke-width="7"/><text x="95" y="62" text-anchor="middle" font-family="Anton" font-size="44" fill="#ef5b45">FICHA B</text><line x1="26" y1="96" x2="164" y2="96" stroke="#14183a" stroke-width="5"/><line x1="26" y1="122" x2="164" y2="122" stroke="#14183a" stroke-width="5"/><line x1="26" y1="148" x2="110" y2="148" stroke="#14183a" stroke-width="5"/></g></g>
+    <g id="st2"><g transform="translate(550 240)"><rect x="-6" y="12" width="190" height="160" fill="#fff" stroke="#14183a" stroke-width="6" transform="rotate(-6 100 90)"/><rect x="0" y="0" width="190" height="170" fill="#fff" stroke="#14183a" stroke-width="7"/><text x="95" y="62" text-anchor="middle" font-family="Anton" font-size="44" fill="#13237a">FICHA C</text><line x1="26" y1="96" x2="164" y2="96" stroke="#14183a" stroke-width="5"/><line x1="26" y1="122" x2="150" y2="122" stroke="#14183a" stroke-width="5"/></g></g>
+  </svg>
+  <div class="abs hand" id="s1note" style="left:90px;top:640px;font-size:76px;color:var(--coral);transform:rotate(-4deg)">…para el mismo problema</div>
+</div>
+
+<!-- S2: comic panel, students -->
+<div class="scene" id="s2">
+  <div class="abs" style="left:60px;top:230px;width:960px;height:1110px;border:9px solid var(--ink);background:#fbf5e6;border-radius:6px;overflow:hidden" id="panel">
+    <svg class="ink" width="942" height="1092" viewBox="0 0 942 1092">
+      <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="4" fill="#9fc3ff"/></pattern></defs>
+      <rect width="942" height="1092" fill="url(#dots)" opacity=".5"/>
+      <!-- three students: circle, square, triangle -->
+      <g id="kidA" transform="translate(90 560)"><circle cx="110" cy="110" r="105" fill="#ffc928" stroke="#14183a" stroke-width="8"/><circle cx="80" cy="95" r="16" fill="#14183a"/><circle cx="140" cy="95" r="16" fill="#14183a"/><path d="M80 150 h60" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+      <g id="kidB" transform="translate(360 580)"><rect x="0" y="0" width="200" height="200" rx="26" fill="#9fc3ff" stroke="#14183a" stroke-width="8"/><circle cx="68" cy="82" r="16" fill="#14183a"/><circle cx="132" cy="82" r="16" fill="#14183a"/><path d="M70 140 h60" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+      <g id="kidC" transform="translate(630 540)"><path d="M110 0 L225 230 L-5 230 Z" fill="#ef5b45" stroke="#14183a" stroke-width="8" stroke-linejoin="round"/><circle cx="85" cy="140" r="15" fill="#14183a"/><circle cx="135" cy="140" r="15" fill="#14183a"/><path id="kidCmouth" d="M92 190 q18 -14 36 0" fill="none" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+      <!-- desks -->
+      <rect x="40" y="800" width="862" height="34" fill="#c98a4b" stroke="#14183a" stroke-width="8"/>
+      <!-- sheets on desks -->
+      <g transform="translate(110 840) rotate(-3)"><rect width="170" height="120" fill="#fff" stroke="#14183a" stroke-width="6"/><text x="85" y="62" text-anchor="middle" font-family="Anton" font-size="38" fill="#1f3fb4">FICHA A</text></g>
+      <g transform="translate(380 845) rotate(2)"><rect width="170" height="120" fill="#fff" stroke="#14183a" stroke-width="6"/><text x="85" y="62" text-anchor="middle" font-family="Anton" font-size="38" fill="#13237a">FICHA C</text></g>
+      <g id="easy" transform="translate(650 600) rotate(6)"><rect width="200" height="150" fill="#fff" stroke="#14183a" stroke-width="7"/><text x="100" y="70" text-anchor="middle" font-family="Anton" font-size="46" fill="#ef5b45">FICHA B</text><g transform="translate(100 112) rotate(-12)"><rect x="-80" y="-26" width="160" height="50" fill="none" stroke="#ef5b45" stroke-width="6"/><text x="0" y="15" text-anchor="middle" font-family="Anton" font-size="36" fill="#ef5b45">FÁCIL</text></g></g>
+    </svg>
+    <div class="abs" id="bubble" style="left:150px;top:90px;width:700px;background:#fff;border:8px solid var(--ink);border-radius:60px;padding:40px 44px;font:900 66px/1.08 Inter;text-align:center">¿Por qué la mía es la fácil?
+      <svg class="abs" style="right:150px;bottom:-78px" width="90" height="80"><path d="M0 0 L80 76 L46 0" fill="#fff" stroke="#14183a" stroke-width="8" stroke-linejoin="round"/></svg></div>
+  </div>
+</div>
+
+<!-- S3: statement -->
+<div class="scene" id="s3">
+  <div class="abs anton" style="left:80px;top:330px;width:920px;font-size:150px;color:var(--cobalt)">El apoyo<br>no debería<br><span id="senalar" style="position:relative;color:var(--coral)">señalar<svg class="abs ink" id="und" style="left:-10px;top:150px" width="560" height="60"><path id="undp" d="M5 30 C120 10 260 50 550 22" fill="none" stroke="#ffc928" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg></span><br>a nadie.</div>
+  <svg class="abs ink" id="finger" style="left:640px;top:980px" width="330" height="300" viewBox="0 0 330 300">
+    <path d="M40 150 h150 a22 22 0 0 1 0 44 h-30 v20 a18 18 0 0 1 -18 18 h-80 a22 22 0 0 1 -22 -22 z" fill="#fff" stroke="#14183a" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M190 150 h90 a18 18 0 0 1 0 36 h-90" fill="#fff" stroke="#14183a" stroke-width="8"/>
+    <g id="cross" opacity="0"><path d="M20 40 L310 280" stroke="#ef5b45" stroke-width="22" stroke-linecap="round"/><path d="M310 40 L20 280" stroke="#ef5b45" stroke-width="22" stroke-linecap="round"/></g>
+  </svg>
+</div>
+
+<!-- S4/S5: same reto x3 -->
+<div class="scene" id="s4">
+  <div class="abs anton" id="s4title" style="left:70px;top:230px;width:940px;font-size:118px;color:var(--cobalt);text-align:center">¿Y si todos tienen<br><span style="color:var(--coral)">el mismo reto?</span></div>
+  <div id="cards"></div>
+  <svg class="abs ink" id="s4kids" style="left:0;top:1040px" width="1080" height="180" viewBox="0 0 1080 180">
+ <g transform="translate(150 0)"><circle cx="80" cy="85" r="75" fill="#ffc928" stroke="#14183a" stroke-width="7"/><circle cx="58" cy="75" r="11" fill="#14183a"/><circle cx="102" cy="75" r="11" fill="#14183a"/><path d="M55 112 q25 22 50 0" fill="none" stroke="#14183a" stroke-width="7" stroke-linecap="round"/></g>
+ <g transform="translate(465 10)"><rect width="150" height="150" rx="20" fill="#9fc3ff" stroke="#14183a" stroke-width="7"/><circle cx="50" cy="65" r="11" fill="#14183a"/><circle cx="100" cy="65" r="11" fill="#14183a"/><path d="M50 102 q25 22 50 0" fill="none" stroke="#14183a" stroke-width="7" stroke-linecap="round"/></g>
+ <g transform="translate(770 0)"><path d="M80 0 L165 165 L-5 165 Z" fill="#ef5b45" stroke="#14183a" stroke-width="7" stroke-linejoin="round"/><circle cx="62" cy="105" r="11" fill="#14183a"/><circle cx="98" cy="105" r="11" fill="#14183a"/><path d="M58 135 q22 18 44 0" fill="none" stroke="#14183a" stroke-width="7" stroke-linecap="round"/></g>
+</svg>
+  <div class="abs" id="s5label" style="left:0;right:0;top:1230px;text-align:center"><span class="tag" style="font-size:40px;padding:16px 26px">Mismos números · mismo solucionario</span></div>
+</div>
+
+<!-- S6/S7/S8: real captures -->
+<div class="scene" id="s6">
+  <div class="abs" id="realtag" style="left:200px;top:488px;z-index:5"><span class="tag">Captura real del recurso</span></div>
+  <div class="abs shot" id="cardwrap" style="left:214px;top:548px;width:652px;height:840px"><div id="cardin" class="abs" style="left:0;top:0;width:640px">
+    <img id="c_model" src="assets/r1_model.png"><img id="c_guide" class="abs" style="left:0;top:0;width:100%" src="assets/r1_guide.png"><img id="c_free" class="abs" style="left:0;top:0;width:100%" src="assets/r1_free.png">
+    <img id="c_typed" class="abs" style="left:0;top:0;width:100%" src="assets/r1_model_typed.png"><img id="c_ok" class="abs" style="left:0;top:0;width:100%" src="assets/r1_free_ok.png">
+  </div></div>
+  <div class="abs shot" id="modewrap" style="left:490px;top:212px;width:560px;box-shadow:12px 12px 0 var(--coral)"><div style="position:relative">
+    <img id="m_model" src="assets/mode_model.png"><img id="m_guide" class="abs" style="left:0;top:0;width:100%" src="assets/mode_guide.png"><img id="m_free" class="abs" style="left:0;top:0;width:100%" src="assets/mode_free.png">
+    <div id="tap" class="abs" style="width:56px;height:56px;border-radius:50%;border:6px solid var(--coral);left:20px;top:60px"></div>
+  </div></div>
+  <svg class="abs ink" id="ring" style="left:174px;top:1108px" width="380" height="200"><ellipse cx="190" cy="100" rx="150" ry="58" fill="none" stroke="#ef5b45" stroke-width="10" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="ringp" transform="rotate(-4 190 100)"/></svg>
+  <div class="abs hand" id="ringnote" style="left:120px;top:300px;font-size:96px;color:var(--coral);transform:rotate(-6deg)">¡el 18 sigue ahí!</div>
+  <div class="abs shot" id="solwrap" style="left:110px;top:420px;width:860px"><img src="assets/solucionario.png">
+    <svg class="abs ink" style="left:0;top:0" width="860" height="845">
+      <g id="ticks" fill="none" stroke="#ef5b45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"></g></svg></div>
+  <div class="abs anton" id="soltitle" style="left:110px;top:300px;font-size:96px;color:var(--cobalt)">Un solo solucionario</div>
+</div>
+
+<!-- S9: close -->
+<div class="scene" id="s9" style="background:var(--cobalt)">
+  <div class="abs anton" style="left:70px;top:300px;width:940px;font-size:182px;color:var(--paper)"><span id="c1">Cambia<br>la ayuda,</span><br><span id="c2" style="color:var(--yellow)">no el reto.</span></div>
+  <svg class="abs ink" style="left:120px;top:930px" width="840" height="300" viewBox="0 0 840 300">
+    <g id="j0"><circle cx="130" cy="150" r="95" fill="#ffc928" stroke="#14183a" stroke-width="8"/><circle cx="102" cy="135" r="14" fill="#14183a"/><circle cx="158" cy="135" r="14" fill="#14183a"/><path d="M95 180 q35 30 70 0" fill="none" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+    <g id="j1"><rect x="330" y="60" width="180" height="180" rx="24" fill="#9fc3ff" stroke="#14183a" stroke-width="8"/><circle cx="392" cy="135" r="14" fill="#14183a"/><circle cx="448" cy="135" r="14" fill="#14183a"/><path d="M385 180 q35 30 70 0" fill="none" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+    <g id="j2"><path d="M700 40 L810 250 L590 250 Z" fill="#ef5b45" stroke="#14183a" stroke-width="8" stroke-linejoin="round"/><circle cx="678" cy="170" r="14" fill="#14183a"/><circle cx="722" cy="170" r="14" fill="#14183a"/><path d="M672 212 q28 22 56 0" fill="none" stroke="#14183a" stroke-width="8" stroke-linecap="round"/></g>
+  </svg>
+  <div class="abs" id="cta" style="left:0;right:0;top:1250px;text-align:center"><span class="tag" style="font-size:42px;padding:18px 28px;background:var(--yellow)">4 retos gratis · enlace en el perfil</span></div>
+</div>
+
+</div><!-- cam -->
+<div id="subs"></div>
+</div>
+<script>
+const W=[["Profe",0.08,0.4],["de",0.48,0.56],["Primaria:",0.68,1.32,1],["tres",1.52,1.76],["fichas",1.84,2.16],["distintas",2.28,2.72,1],["para",2.8,2.88],["el",2.96,3.04],["mismo",3.12,3.36],["problema…",3.44,4.04,1],["y",4.24,4.28],["aun",4.32,4.48],["así",4.6,4.8],["alguien",4.88,5.12],["pregunta:",5.2,5.76,1],["«¿Por",6,6.16],["qué",6.2,6.24],["la",6.32,6.4],["mía",6.44,6.56],["es",6.6,6.64],["la",6.72,6.8],["fácil?»",6.84,7.76,1],["El",7.8,7.84],["apoyo",7.96,8.4],["no",8.48,8.56],["debería",8.6,8.96,1],["señalar",9.04,9.36],["a",9.4,9.44],["nadie.",9.56,10.04,1],["¿Y",10.373,10.4],["si",10.48,10.56],["toda",10.72,10.96],["la",11.04,11.08],["clase",11.12,11.36,1],["tuviera",11.44,11.68],["el",11.76,11.84],["mismo",11.92,12.08],["reto?",12.16,12.48,1],["Mismos",12.96,13.28],["problemas,",13.36,14.08,1],["mismas",14.133,14.4],["cantidades.",14.52,15.52,1],["Cada",15.56,15.76],["alumno",15.8,16.08],["elige",16.24,16.4],["su",16.48,16.56],["ayuda:",16.6,17.2,1],["modelo",17.28,17.52],["de",17.6,17.68],["datos,",17.96,18.4,1],["guía",18.44,18.56],["de",18.64,18.68],["resolución",18.72,19.36,1],["o",19.52,19.6],["espacio",19.68,20.08],["libre.",20.16,20.88,1],["Y",20.933,20.987],["puede",21.04,21.2],["cambiarla",21.28,21.76,1],["sin",21.88,22],["perder",22.08,22.32],["su",22.4,22.48],["respuesta.",22.76,23.44,1],["Tú",23.48,23.6],["corriges",23.68,24.16],["con",24.28,24.4,1],["un",24.48,24.56],["solo",24.64,24.8],["solucionario.",24.88,26,1],["Cambia",26.071,26.32],["la",26.36,26.4],["ayuda,",26.48,27.04,1],["no",27.12,27.2],["el",27.28,27.36],["reto.",27.44,28.16,1],["Cuatro",28.24,28.48],["retos",28.56,28.8],["gratis,",28.88,29.44,1],["enlace",29.52,29.84],["en",29.88,29.92],["el",29.96,30],["perfil.",30.2,30.72,1]];
+// chunks
+const CH=[];{let cur=[];for(const w of W){cur.push(w);if(w[3]){CH.push(cur);cur=[]}}}
+CH.forEach((c,i)=>{c.start=c[0][1]-0.06;c.end=(i+1<CH.length)?CH[i+1][0][1]-0.06:31.6;});
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=x=>{x=cl(x);const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const ramp=(t,a,d)=>ease((t-a)/d);
+const vis=(t,a,b,f=0.18)=>cl(Math.min((t-a)/f,(b-t)/f));
+// build S4 cards
+(function(){let h='';for(let i=0;i<3;i++){h+=`<div class="abs" id="k${i}" style="left:0;top:0;width:300px;height:420px;background:#fff;border:7px solid #14183a;border-radius:18px;padding:22px 20px;box-shadow:10px 10px 0 ${['#ffc928','#9fc3ff','#ef5b45'][i]}">
+<div style="font:800 26px Inter;letter-spacing:.1em;color:#1f3fb4">RETO 1</div>
+<div style="font:800 36px/1.25 Inter;margin-top:14px">Ana tiene <span class="n1" style="padding:0 6px;border-radius:6px">12</span> lápices. Recibe <span class="n2" style="padding:0 6px;border-radius:6px">6</span> más. ¿Cuántos tiene ahora?</div></div>`}
+$('cards').innerHTML=h;})();
+const kidCol=['#ffc928','#9fc3ff','#ef5b45'];
+function shake(t,at,amp=14,dur=.25){const x=(t-at)/dur;if(x<0||x>1)return [0,0];const k=amp*(1-x);return [Math.sin(t*90)*k,Math.cos(t*77)*k*.6]}
+function render(t){
+  // boil seed every 3 frames
+  $('turb').setAttribute('seed',1+Math.floor(t*10)%4);
+  // camera
+  let s=1,tx=0,ty=0,rot=0;
+  const punches=[1.52,1.84,2.28,6.0,7.8,10.37,12.96,15.56,26.07,27.12];
+  for(const p of punches){const [a,b]=shake(t,p,10);tx+=a;ty+=b}
+  if(t<4.15){s=1+0.04*t/4.15}
+  else if(t<7.8){s=1+0.10*ease((t-5.95)/.25);ty+= -40*ease((t-5.95)/.25)}
+  else if(t<10.3){s=1.06-0.06*ease((t-7.8)/2.4)}
+  else if(t<15.55){s=1+0.03*((t-10.3)/5.2)}
+  else if(t<26){s=1}
+  else {s=1+0.05*ease((t-26)/5)}
+  $('cam').style.transform=`translate(${tx}px,${ty}px) scale(${s}) rotate(${rot}deg)`;
+  // scene visibility
+  const sv={s1:vis(t,-1,4.15,.12),s2:vis(t,4.15,7.8,.12),s3:vis(t,7.8,10.33,.12),s4:vis(t,10.33,15.55,.12),s6:vis(t,15.55,26.03,.12),s9:vis(t,26.03,40,.12)};
+  for(const k in sv)$(k).style.opacity=sv[k];
+  // S1
+  if(t<4.3){
+    [1.52,1.84,2.28].forEach((a,i)=>{const p=back((t-a+0.25)/0.35);const g=$('st'+i);g.setAttribute('transform',`translate(0 ${(-500)*(1-p)})`);g.style.opacity=t>a-0.25?1:0});
+    $('s1title').style.transform=`translateY(${-30*(1-ramp(t,0,.3))}px)`;
+    $('s1note').style.opacity=ramp(t,2.8,.25);$('s1note').style.transform=`rotate(-4deg) scale(${0.8+0.2*back((t-2.8)/.35)})`;
+    $('sweat').setAttribute('transform',`translate(0 ${((t*40)%40)})`);$('sweat').style.opacity=t>2.3?1:0;
+    const look=t>3?-6:6;$('pe1').setAttribute('cx',76+look);$('pe2').setAttribute('cx',151+look);
+    $('pmouth').setAttribute('d',t>2.3?'M76 236 q10 -14 20 0 q10 14 20 0 q10 -14 20 0':'M80 226 q28 14 56 0');
+  }
+  // S2
+  if(t>4&&t<8){
+    const b=back((t-5.95)/.3);$('bubble').style.transform=`scale(${cl(b,0,1.2)})`;$('bubble').style.opacity=t>5.95?1:0;
+    $('easy').setAttribute('transform',`translate(650 ${600-20*Math.abs(Math.sin(t*6))}) rotate(${6+4*Math.sin(t*5)})`);
+    // kids A,B glance to C at 6.3
+    const g=ease((t-6.3)/.2)*14;['kidA','kidB'].forEach(k=>{const e=$(k).querySelectorAll('circle');const off=(k=='kidA')?1:0;e.forEach((c,j)=>{if(c.getAttribute('fill')=='#14183a'){if(!c.dataset.x)c.dataset.x=c.getAttribute('cx');c.setAttribute('cx',+c.dataset.x+g)}})});
+    $('kidCmouth').setAttribute('d',t>6?'M92 200 q18 -18 36 0':'M92 190 q18 -14 36 0');
+  }
+  // S3
+  if(t>7.7&&t<10.5){$('undp').setAttribute('stroke-dashoffset',1-ramp(t,9.04,.4));$('cross').setAttribute('opacity',t>9.6?1:0);$('finger').style.transform=`translateX(${-40*Math.sin(t*8)*(t<9.6?1:0)}px) rotate(${t>9.6?-8:0}deg)`;}
+  // S4/S5
+  if(t>10.2&&t<15.7){
+    const al=ease((t-10.8)/0.8);
+    for(let i=0;i<3;i++){const k=$('k'+i);const sx=[80,390,700][i],sy=[900,900,900][i];const fx=[-200,390,1100][i],fy=[1300,1600,1250][i];const r=(1-al)*[-25,12,30][i]+[-3,0,3][i];
+      const x=fx+(sx-fx)*al,y=fy+(sy-fy)*al;k.style.transform=`translate(${x}px,${y-300}px) rotate(${r}deg)`;
+      k.querySelector('.n1').style.background=t>13.36?'#ffc928':'transparent';k.querySelector('.n2').style.background=t>14.52?'#ffc928':'transparent';}
+    $('s4title').style.transform=`scale(${0.9+0.1*back((t-10.37)/.35)})`;
+    $('s5label').style.opacity=ramp(t,12.96,.25);$('s4kids').style.opacity=ramp(t,11.3,.3);$('s4kids').style.transform=`translateY(${40*(1-ramp(t,11.3,.35))}px)`;$('s5label').style.transform=`translateY(${30*(1-ramp(t,12.96,.3))}px)`;
+  }
+  // S6-S8
+  if(t>15.4&&t<26.2){
+    const mode=t<18.44?'model':t<19.68?'guide':'free';
+    const inCards=t<23.5;
+    $('cardwrap').style.opacity=inCards?1:0;$('modewrap').style.opacity=t<20.93?1:0;
+    ['model','guide','free'].forEach(m=>$('m_'+m).style.opacity=(m==mode)?1:0);
+    let card='c_'+mode;if(mode=='model'&&t>=17.85)card='c_typed';if(t>=22.76)card='c_ok';
+    ['c_model','c_guide','c_free','c_typed','c_ok'].forEach(c=>$(c).style.opacity=(c==card)?1:0);
+    // entrance
+    const e=back((t-15.56)/.45);$('cardwrap').style.transform=`translateY(${(1-cl(e,0,1.1))*700}px) rotate(${-2+2*cl(e,0,1)}deg)`;
+    $('modewrap').style.transform=`translateX(${(1-ramp(t,16.6,.4))*700}px) rotate(3deg)`;
+    // tap ring
+    const taps={model:[17.28,168],guide:[18.44,300],free:[19.68,430]};const tp=taps[mode];const tk=(t-tp[0]);$('tap').style.top=(tp[1]*548/965-28)+'px';$('tap').style.left='38px';$('tap').style.opacity=tk>=0&&tk<.6?1-tk/.6:0;$('tap').style.transform=`scale(${0.6+tk*1.4})`;
+    // zoom to answer during 20.93-23.5: scroll card
+    
+    $('ringp').setAttribute('stroke-dashoffset',1-ramp(t,21.3,.35));$('ring').style.opacity=t>21.28&&t<23.5?1:0;$('realtag').style.opacity=t<23.5?ramp(t,15.9,.2):0;
+    $('ringnote').style.opacity=t>21.6&&t<23.5?1:0;$('ringnote').style.transform=`rotate(-6deg) scale(${0.7+0.3*back((t-21.6)/.3)})`;
+    // solucionario
+    $('solwrap').style.opacity=t>=23.5?1:0;$('soltitle').style.opacity=t>=23.5?1:0;$('solwrap').style.transform=`translateY(${(1-back((t-23.5)/.4))*600}px)`;
+    const ys=[204,262,320,377];let ticks='';ys.forEach((y,i)=>{const p=ramp(t,24.0+i*0.3,.2);if(p>0){const L=p;ticks+=`<path d="M720 ${y} l${18*Math.min(1,L*2)} ${18*Math.min(1,L*2)} ${L>.5?`l${40*(L-.5)*2} ${-44*(L-.5)*2}`:''}"/>`}});$('ticks').innerHTML=ticks;
+  }
+  // S9
+  if(t>25.9){$('c1').style.opacity=t>26.07?1:0;$('c2').style.opacity=t>27.12?1:0;$('c2').style.display='inline-block';$('c2').style.transform=`scale(${cl(back((t-27.12)/.3),0,1.2)})`;
+    ['j0','j1','j2'].forEach((j,i)=>{const h=Math.abs(Math.sin((t-27.2)*7+i))*30*(t>27.2?1:0);$(j).setAttribute('transform',`translate(0 ${-h})`)});
+    $('cta').style.opacity=t>28.24?1:0;$('cta').style.transform=`scale(${cl(back((t-28.24)/.35),0,1.2)})`;}
+  // subtitles
+  let html='';for(const c of CH){if(t>=c.start&&t<c.end){html='<span class="box">'+c.map(w=>`<b class="${t>=w[1]-0.03?'on':''}">${w[0]}</b>`).join(' ')+'</span>';break}}
+  $('subs').innerHTML=html;
+}
+window.render=render;render(0);
+</script>
+</body></html>
