@@ -1,0 +1,17 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:430,height:860},deviceScaleFactor:2.5});
+await p.goto('http://localhost:8765/recursos/mismo-reto/',{waitUntil:'load'});
+await p.evaluate(()=>{document.querySelectorAll('.ad-slot,script[src*=publicidad]').forEach(e=>e.remove())});
+const card=p.locator('.mr-card').first();
+const shot=async n=>{await card.scrollIntoViewIfNeeded();await card.screenshot({path:`cap/${n}.png`});};
+await p.screenshot({path:'cap/hero.png'});
+await p.locator('.mr-mode').screenshot({path:'cap/mode_model.png'});
+await shot('r1_model');
+await p.fill('#ans0','18');
+await shot('r1_model_typed');
+await p.check('input[value=guide]');await p.locator('.mr-mode').screenshot({path:'cap/mode_guide.png'});await shot('r1_guide');
+await p.check('input[value=free]');await p.locator('.mr-mode').screenshot({path:'cap/mode_free.png'});await shot('r1_free');
+await p.click('[data-check="0"]');await shot('r1_free_ok');
+console.log(await p.inputValue('#ans0'), await p.textContent('#feedback0'), await p.textContent('#progress'));
+await p.locator('details.mr-teacher').evaluate(d=>d.open=true);await p.locator('details.mr-teacher').screenshot({path:'cap/solucionario.png'});
+await b.close();})();

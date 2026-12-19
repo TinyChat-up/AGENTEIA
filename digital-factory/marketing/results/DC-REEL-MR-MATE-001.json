@@ -1,0 +1,42 @@
+{
+  "id": "DC-REEL-MR-MATE-001",
+  "brand": "Didáctica Canalla",
+  "status": "ready_for_review",
+  "autorizado_para_publicacion": false,
+  "created_at": "2026-12-19T09:25:00+01:00",
+  "video": "digital-factory/marketing/results/DC-REEL-MR-MATE-001.mp4",
+  "cover": "digital-factory/marketing/results/DC-REEL-MR-MATE-001.jpg",
+  "subtitles": "digital-factory/marketing/results/DC-REEL-MR-MATE-001.srt",
+  "report": "digital-factory/marketing/results/DC-REEL-MR-MATE-001.md",
+  "contact_sheet": "digital-factory/marketing/results/DC-REEL-MR-MATE-001/contact_sheet.jpg",
+  "source": "digital-factory/marketing/results/DC-REEL-MR-MATE-001/source/",
+  "technical": {
+    "codec": "H.264 High, yuv420p", "resolution": "1080x1920", "fps": 30, "frames": 948,
+    "duration_s": 31.6, "audio": "AAC 160 kbps estéreo 48 kHz, -15.4 LUFS integrado, pico -1.3 dBFS",
+    "size_bytes": 9378561,
+    "sha256": "94bcc19b304713916110d8ecf84d02077f517b73dfe4561eb914896df035651e"
+  },
+  "voice": {
+    "provider": "ElevenLabs", "voice": "Lucía", "voice_id": "s4NXWwstm4IwAI2dMQ6M", "model": "eleven_v4",
+    "plan": "Starter activo (licencia comercial), comprobado con account_get_usage el 19/12 antes de generar",
+    "credits_used": 257, "takes": 1, "duration_s": 30.64, "extra_cost_eur": 0
+  },
+  "checks": {
+    "ffprobe": "ok (1080x1920, 30 fps, 31.6 s, h264 + aac)",
+    "full_decode_ffmpeg_null": "ok, sin errores",
+    "frames_reviewed": 26,
+    "subtitle_sync": "subtítulos generados con las marcas de tiempo por palabra de ElevenLabs; silencios del audio final coinciden con el original (1.21/1.50 s, 3.88/4.13 s)",
+    "math": "12+6=18, 10-8=2, 3x5=15, 16:4=4 coinciden con el solucionario del recurso",
+    "resource_real": "capturas reales del recurso servido desde el código de producción (main 1e557d4) con Playwright; recorrido probado: escribir 18, cambiar de apoyo sin perder la respuesta, Comprobar -> «Correcto»",
+    "public_url_opened": false,
+    "public_url_note": "el proxy del contenedor bloquea didacticacanalla0.vercel.app; no se ha abierto la URL pública en esta ejecución",
+    "rights": "ilustraciones y criaturas originales en SVG; fuentes Anton y Caveat (SIL OFL); efectos sonoros sintetizados por código; sin música; voz ElevenLabs Starter"
+  },
+  "quality_score": {"total": 84, "threshold_90_met": false, "detail_in": "DC-REEL-MR-MATE-001.md"},
+  "pending_before_publication": [
+    "Abrir la URL pública de forma anónima y confirmar que coincide con estas capturas (G5)",
+    "Confirmar que el perfil tiene el enlace al recurso, porque la voz y el texto dicen «enlace en el perfil»",
+    "Gates G1-G4 de CALIDAD_DIDACTICA.md siguen sin auditoría independiente para Mismo Reto",
+    "Autorización de publicación de Alejandro"
+  ]
+}
