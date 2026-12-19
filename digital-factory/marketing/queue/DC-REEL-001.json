@@ -2,7 +2,7 @@
   "id": "DC-REEL-001",
   "brand": "Didáctica Canalla",
   "network": "tiktok",
-  "status": "queued",
+  "status": "rejected",
   "template": "original_mission_demo",
   "duration_seconds": 23,
   "format": "1080x1920 30fps",
@@ -67,5 +67,8 @@
     "budget": "Cero euros adicionales. Generar solo si el conector de ElevenLabs está autorizado en la rutina, la licencia de esa voz y el plan permiten promoción comercial, y hay créditos incluidos suficientes sin cargos ni recargas. Si no se puede comprobar, no generar audio ni activar pagos: marcar blocked_voice y conservar un montaje mudo subtitulado como borrador para revisión.",
     "security": "OAuth o credencial protegida existente; nunca claves, tokens, datos privados de cuenta, archivos privados ni URLs de autenticación en GitHub. Solo incorporar al repo público audio final destinado a difusión y autorizado.",
     "evidence": "Identificar voice_id y modelo en la ficha de resultados sin datos privados; declarar origen, licencia comprobada, duración, sincronía, reproducción y cualquier limitación. No afirmar que ElevenLabs se usó si no se obtuvo un archivo de audio válido."
-  }
+  },
+  "autorizado_para_render": false,
+  "autorizado_para_publicacion": false,
+  "rechazo_editorial": "Encargo rechazado. No renderizar, reutilizar, programar ni publicar sin nueva decisión editorial explícita. Se conserva el contenido histórico para trazabilidad."
 }
